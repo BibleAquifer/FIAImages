@@ -21,18 +21,18 @@
 "resource": [],
 "acai": [
 {
-"id": "realia:Bed",
-"type": "realia",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "lit"
-},
-{
 "id": "realia:Lampstand.2",
 "type": "realia",
 "confidence": 0.18,
 "match_method": "canonical",
 "preferred_label": "chandelier"
+},
+{
+"id": "realia:Bed",
+"type": "realia",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "lit"
 }
 ]
 }
@@ -59,18 +59,18 @@
 "resource": [],
 "acai": [
 {
-"id": "realia:Bed",
-"type": "realia",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "lit"
-},
-{
 "id": "realia:Lampstand.2",
 "type": "realia",
 "confidence": 0.18,
 "match_method": "canonical",
 "preferred_label": "chandelier"
+},
+{
+"id": "realia:Bed",
+"type": "realia",
+"confidence": 0.18,
+"match_method": "canonical",
+"preferred_label": "lit"
 }
 ]
 }
@@ -303,18 +303,18 @@
 "preferred_label": "filet de pêche"
 },
 {
-"id": "keyterm:Proclaim",
-"type": "keyterm",
-"confidence": 0.3118,
-"match_method": "canonical",
-"preferred_label": "proclamer"
-},
-{
 "id": "keyterm:Command",
 "type": "keyterm",
 "confidence": 0.3118,
 "match_method": "canonical",
 "preferred_label": "ordonner"
+},
+{
+"id": "keyterm:Proclaim",
+"type": "keyterm",
+"confidence": 0.3118,
+"match_method": "canonical",
+"preferred_label": "proclamer"
 },
 {
 "id": "keyterm:Parable",
@@ -338,11 +338,11 @@
 "preferred_label": "royaume"
 },
 {
-"id": "person:James",
-"type": "person",
+"id": "place:GalileeSea",
+"type": "place",
 "confidence": 0.2594,
 "match_method": "canonical",
-"preferred_label": "Jacques"
+"preferred_label": "mer de Galilée"
 },
 {
 "id": "place:Gennesaret",
@@ -352,11 +352,11 @@
 "preferred_label": "Génésareth"
 },
 {
-"id": "place:GalileeSea",
-"type": "place",
+"id": "person:James",
+"type": "person",
 "confidence": 0.2594,
 "match_method": "canonical",
-"preferred_label": "mer de Galilée"
+"preferred_label": "Jacques"
 },
 {
 "id": "keyterm:GoodNews",
@@ -366,13 +366,6 @@
 "preferred_label": "bonne nouvelle"
 },
 {
-"id": "place:Capernaum",
-"type": "place",
-"confidence": 0.2583,
-"match_method": "canonical",
-"preferred_label": "Capernaüm"
-},
-{
 "id": "person:John.2",
 "type": "person",
 "confidence": 0.2583,
@@ -380,11 +373,11 @@
 "preferred_label": "Jean"
 },
 {
-"id": "group:GenericDisciples",
-"type": "group",
-"confidence": 0.2572,
+"id": "place:Capernaum",
+"type": "place",
+"confidence": 0.2583,
 "match_method": "canonical",
-"preferred_label": "groupe de disciples"
+"preferred_label": "Capernaüm"
 },
 {
 "id": "keyterm:Serve",
@@ -394,11 +387,11 @@
 "preferred_label": "servir"
 },
 {
-"id": "keyterm:Example",
+"id": "keyterm:Believe",
 "type": "keyterm",
 "confidence": 0.2572,
 "match_method": "canonical",
-"preferred_label": "symbole"
+"preferred_label": "croire"
 },
 {
 "id": "place:Jordan",
@@ -408,11 +401,18 @@
 "preferred_label": "Jourdain"
 },
 {
-"id": "keyterm:Believe",
+"id": "group:GenericDisciples",
+"type": "group",
+"confidence": 0.2572,
+"match_method": "canonical",
+"preferred_label": "groupe de disciples"
+},
+{
+"id": "keyterm:Example",
 "type": "keyterm",
 "confidence": 0.2572,
 "match_method": "canonical",
-"preferred_label": "croire"
+"preferred_label": "symbole"
 }
 ]
 }
@@ -594,6 +594,20 @@
 "preferred_label": "croire en"
 },
 {
+"id": "keyterm:EnticedToServe",
+"type": "keyterm",
+"confidence": 0.3635,
+"match_method": "canonical",
+"preferred_label": "être attiré à servir"
+},
+{
+"id": "keyterm:Redeem",
+"type": "keyterm",
+"confidence": 0.3635,
+"match_method": "canonical",
+"preferred_label": "racheter"
+},
+{
 "id": "person:Gehazi",
 "type": "person",
 "confidence": 0.3635,
@@ -613,20 +627,6 @@
 "confidence": 0.3635,
 "match_method": "canonical",
 "preferred_label": "se confier"
-},
-{
-"id": "keyterm:Redeem",
-"type": "keyterm",
-"confidence": 0.3635,
-"match_method": "canonical",
-"preferred_label": "racheter"
-},
-{
-"id": "keyterm:EnticedToServe",
-"type": "keyterm",
-"confidence": 0.3635,
-"match_method": "canonical",
-"preferred_label": "être attiré à servir"
 },
 {
 "id": "realia:Rod",
@@ -650,18 +650,18 @@
 "preferred_label": "gros bétail"
 },
 {
-"id": "keyterm:Witness.2",
-"type": "keyterm",
-"confidence": 0.3108,
-"match_method": "canonical",
-"preferred_label": "témoignage"
-},
-{
 "id": "keyterm:Sin",
 "type": "keyterm",
 "confidence": 0.3108,
 "match_method": "canonical",
 "preferred_label": "pécher"
+},
+{
+"id": "keyterm:Witness.2",
+"type": "keyterm",
+"confidence": 0.3108,
+"match_method": "canonical",
+"preferred_label": "témoignage"
 },
 {
 "id": "fauna:Locust",
@@ -699,20 +699,6 @@
 "preferred_label": "tribu de Lévi"
 },
 {
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.2508,
-"match_method": "canonical",
-"preferred_label": "maison"
-},
-{
-"id": "fauna:Goat",
-"type": "fauna",
-"confidence": 0.2508,
-"match_method": "canonical",
-"preferred_label": "chèvre"
-},
-{
 "id": "flora:Grass",
 "type": "flora",
 "confidence": 0.2508,
@@ -720,11 +706,25 @@
 "preferred_label": "herbe"
 },
 {
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.2508,
+"match_method": "canonical",
+"preferred_label": "maison"
+},
+{
 "id": "fauna:Flock",
 "type": "fauna",
 "confidence": 0.2508,
 "match_method": "canonical",
 "preferred_label": "troupeau"
+},
+{
+"id": "fauna:Goat",
+"type": "fauna",
+"confidence": 0.2508,
+"match_method": "canonical",
+"preferred_label": "chèvre"
 }
 ]
 }
@@ -911,18 +911,18 @@
 "preferred_label": "Jébusiens"
 },
 {
-"id": "person:Rachel",
-"type": "person",
-"confidence": 0.3626,
-"match_method": "canonical",
-"preferred_label": "Rachel"
-},
-{
 "id": "person:Nabal",
 "type": "person",
 "confidence": 0.3626,
 "match_method": "canonical",
 "preferred_label": "Nabal"
+},
+{
+"id": "person:Rachel",
+"type": "person",
+"confidence": 0.3626,
+"match_method": "canonical",
+"preferred_label": "Rachel"
 },
 {
 "id": "person:Nathan.2",
@@ -932,11 +932,11 @@
 "preferred_label": "Nathan"
 },
 {
-"id": "keyterm:Life",
-"type": "keyterm",
+"id": "deity:Demons",
+"type": "deity",
 "confidence": 0.3616,
 "match_method": "canonical",
-"preferred_label": "vie"
+"preferred_label": "Démons"
 },
 {
 "id": "keyterm:Sin",
@@ -946,11 +946,11 @@
 "preferred_label": "pécher"
 },
 {
-"id": "deity:Demons",
-"type": "deity",
+"id": "keyterm:Life",
+"type": "keyterm",
 "confidence": 0.3616,
 "match_method": "canonical",
-"preferred_label": "Démons"
+"preferred_label": "vie"
 },
 {
 "id": "fauna:Flock",
@@ -981,13 +981,6 @@
 "preferred_label": "maison"
 },
 {
-"id": "place:Carmel",
-"type": "place",
-"confidence": 0.3103,
-"match_method": "canonical",
-"preferred_label": "Carmel"
-},
-{
 "id": "person:Laban",
 "type": "person",
 "confidence": 0.3103,
@@ -995,18 +988,11 @@
 "preferred_label": "Laban"
 },
 {
-"id": "keyterm:IntactState",
-"type": "keyterm",
-"confidence": 0.3093,
+"id": "place:Carmel",
+"type": "place",
+"confidence": 0.3103,
 "match_method": "canonical",
-"preferred_label": "paix"
-},
-{
-"id": "keyterm:Word",
-"type": "keyterm",
-"confidence": 0.3093,
-"match_method": "canonical",
-"preferred_label": "parole"
+"preferred_label": "Carmel"
 },
 {
 "id": "keyterm:Glory",
@@ -1016,18 +1002,32 @@
 "preferred_label": "gloire"
 },
 {
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.3093,
-"match_method": "canonical",
-"preferred_label": "capacité"
-},
-{
 "id": "person:Judah.4",
 "type": "person",
 "confidence": 0.3093,
 "match_method": "canonical",
 "preferred_label": "Juda"
+},
+{
+"id": "keyterm:IntactState",
+"type": "keyterm",
+"confidence": 0.3093,
+"match_method": "canonical",
+"preferred_label": "paix"
+},
+{
+"id": "group:Judah",
+"type": "group",
+"confidence": 0.3093,
+"match_method": "canonical",
+"preferred_label": "tribu de Juda"
+},
+{
+"id": "keyterm:Word",
+"type": "keyterm",
+"confidence": 0.3093,
+"match_method": "canonical",
+"preferred_label": "parole"
 },
 {
 "id": "keyterm:Kingdom",
@@ -1037,11 +1037,11 @@
 "preferred_label": "royaume"
 },
 {
-"id": "group:Judah",
-"type": "group",
+"id": "keyterm:Ability",
+"type": "keyterm",
 "confidence": 0.3093,
 "match_method": "canonical",
-"preferred_label": "tribu de Juda"
+"preferred_label": "capacité"
 },
 {
 "id": "keyterm:CauseOfJoy",
@@ -1235,18 +1235,18 @@
 "preferred_label": "Jébusiens"
 },
 {
-"id": "person:Rachel",
-"type": "person",
-"confidence": 0.3626,
-"match_method": "canonical",
-"preferred_label": "Rachel"
-},
-{
 "id": "person:Nabal",
 "type": "person",
 "confidence": 0.3626,
 "match_method": "canonical",
 "preferred_label": "Nabal"
+},
+{
+"id": "person:Rachel",
+"type": "person",
+"confidence": 0.3626,
+"match_method": "canonical",
+"preferred_label": "Rachel"
 },
 {
 "id": "person:Nathan.2",
@@ -1256,11 +1256,11 @@
 "preferred_label": "Nathan"
 },
 {
-"id": "keyterm:Life",
-"type": "keyterm",
+"id": "deity:Demons",
+"type": "deity",
 "confidence": 0.3616,
 "match_method": "canonical",
-"preferred_label": "vie"
+"preferred_label": "Démons"
 },
 {
 "id": "keyterm:Sin",
@@ -1270,11 +1270,11 @@
 "preferred_label": "pécher"
 },
 {
-"id": "deity:Demons",
-"type": "deity",
+"id": "keyterm:Life",
+"type": "keyterm",
 "confidence": 0.3616,
 "match_method": "canonical",
-"preferred_label": "Démons"
+"preferred_label": "vie"
 },
 {
 "id": "fauna:Flock",
@@ -1305,13 +1305,6 @@
 "preferred_label": "maison"
 },
 {
-"id": "place:Carmel",
-"type": "place",
-"confidence": 0.3103,
-"match_method": "canonical",
-"preferred_label": "Carmel"
-},
-{
 "id": "person:Laban",
 "type": "person",
 "confidence": 0.3103,
@@ -1319,18 +1312,11 @@
 "preferred_label": "Laban"
 },
 {
-"id": "keyterm:IntactState",
-"type": "keyterm",
-"confidence": 0.3093,
+"id": "place:Carmel",
+"type": "place",
+"confidence": 0.3103,
 "match_method": "canonical",
-"preferred_label": "paix"
-},
-{
-"id": "keyterm:Word",
-"type": "keyterm",
-"confidence": 0.3093,
-"match_method": "canonical",
-"preferred_label": "parole"
+"preferred_label": "Carmel"
 },
 {
 "id": "keyterm:Glory",
@@ -1340,18 +1326,32 @@
 "preferred_label": "gloire"
 },
 {
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.3093,
-"match_method": "canonical",
-"preferred_label": "capacité"
-},
-{
 "id": "person:Judah.4",
 "type": "person",
 "confidence": 0.3093,
 "match_method": "canonical",
 "preferred_label": "Juda"
+},
+{
+"id": "keyterm:IntactState",
+"type": "keyterm",
+"confidence": 0.3093,
+"match_method": "canonical",
+"preferred_label": "paix"
+},
+{
+"id": "group:Judah",
+"type": "group",
+"confidence": 0.3093,
+"match_method": "canonical",
+"preferred_label": "tribu de Juda"
+},
+{
+"id": "keyterm:Word",
+"type": "keyterm",
+"confidence": 0.3093,
+"match_method": "canonical",
+"preferred_label": "parole"
 },
 {
 "id": "keyterm:Kingdom",
@@ -1361,11 +1361,11 @@
 "preferred_label": "royaume"
 },
 {
-"id": "group:Judah",
-"type": "group",
+"id": "keyterm:Ability",
+"type": "keyterm",
 "confidence": 0.3093,
 "match_method": "canonical",
-"preferred_label": "tribu de Juda"
+"preferred_label": "capacité"
 },
 {
 "id": "keyterm:CauseOfJoy",
@@ -1559,18 +1559,18 @@
 "preferred_label": "Jébusiens"
 },
 {
-"id": "person:Rachel",
-"type": "person",
-"confidence": 0.3626,
-"match_method": "canonical",
-"preferred_label": "Rachel"
-},
-{
 "id": "person:Nabal",
 "type": "person",
 "confidence": 0.3626,
 "match_method": "canonical",
 "preferred_label": "Nabal"
+},
+{
+"id": "person:Rachel",
+"type": "person",
+"confidence": 0.3626,
+"match_method": "canonical",
+"preferred_label": "Rachel"
 },
 {
 "id": "person:Nathan.2",
@@ -1580,11 +1580,11 @@
 "preferred_label": "Nathan"
 },
 {
-"id": "keyterm:Life",
-"type": "keyterm",
+"id": "deity:Demons",
+"type": "deity",
 "confidence": 0.3616,
 "match_method": "canonical",
-"preferred_label": "vie"
+"preferred_label": "Démons"
 },
 {
 "id": "keyterm:Sin",
@@ -1594,11 +1594,11 @@
 "preferred_label": "pécher"
 },
 {
-"id": "deity:Demons",
-"type": "deity",
+"id": "keyterm:Life",
+"type": "keyterm",
 "confidence": 0.3616,
 "match_method": "canonical",
-"preferred_label": "Démons"
+"preferred_label": "vie"
 },
 {
 "id": "fauna:Flock",
@@ -1629,13 +1629,6 @@
 "preferred_label": "maison"
 },
 {
-"id": "place:Carmel",
-"type": "place",
-"confidence": 0.3103,
-"match_method": "canonical",
-"preferred_label": "Carmel"
-},
-{
 "id": "person:Laban",
 "type": "person",
 "confidence": 0.3103,
@@ -1643,18 +1636,11 @@
 "preferred_label": "Laban"
 },
 {
-"id": "keyterm:IntactState",
-"type": "keyterm",
-"confidence": 0.3093,
+"id": "place:Carmel",
+"type": "place",
+"confidence": 0.3103,
 "match_method": "canonical",
-"preferred_label": "paix"
-},
-{
-"id": "keyterm:Word",
-"type": "keyterm",
-"confidence": 0.3093,
-"match_method": "canonical",
-"preferred_label": "parole"
+"preferred_label": "Carmel"
 },
 {
 "id": "keyterm:Glory",
@@ -1664,18 +1650,32 @@
 "preferred_label": "gloire"
 },
 {
-"id": "keyterm:Ability",
-"type": "keyterm",
-"confidence": 0.3093,
-"match_method": "canonical",
-"preferred_label": "capacité"
-},
-{
 "id": "person:Judah.4",
 "type": "person",
 "confidence": 0.3093,
 "match_method": "canonical",
 "preferred_label": "Juda"
+},
+{
+"id": "keyterm:IntactState",
+"type": "keyterm",
+"confidence": 0.3093,
+"match_method": "canonical",
+"preferred_label": "paix"
+},
+{
+"id": "group:Judah",
+"type": "group",
+"confidence": 0.3093,
+"match_method": "canonical",
+"preferred_label": "tribu de Juda"
+},
+{
+"id": "keyterm:Word",
+"type": "keyterm",
+"confidence": 0.3093,
+"match_method": "canonical",
+"preferred_label": "parole"
 },
 {
 "id": "keyterm:Kingdom",
@@ -1685,11 +1685,11 @@
 "preferred_label": "royaume"
 },
 {
-"id": "group:Judah",
-"type": "group",
+"id": "keyterm:Ability",
+"type": "keyterm",
 "confidence": 0.3093,
 "match_method": "canonical",
-"preferred_label": "tribu de Juda"
+"preferred_label": "capacité"
 },
 {
 "id": "keyterm:CauseOfJoy",
@@ -1806,18 +1806,18 @@
 "preferred_label": "Hiram"
 },
 {
-"id": "person:David",
-"type": "person",
-"confidence": 0.3858,
-"match_method": "canonical",
-"preferred_label": "David"
-},
-{
 "id": "person:Solomon",
 "type": "person",
 "confidence": 0.3858,
 "match_method": "canonical",
 "preferred_label": "Salomon"
+},
+{
+"id": "person:David",
+"type": "person",
+"confidence": 0.3858,
+"match_method": "canonical",
+"preferred_label": "David"
 },
 {
 "id": "group:Pharisee",
@@ -1862,13 +1862,6 @@
 "preferred_label": "grain"
 },
 {
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.3205,
-"match_method": "canonical",
-"preferred_label": "être un disciple"
-},
-{
 "id": "place:Assyria",
 "type": "place",
 "confidence": 0.3205,
@@ -1883,6 +1876,13 @@
 "preferred_label": "Jésus"
 },
 {
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.3205,
+"match_method": "canonical",
+"preferred_label": "être un disciple"
+},
+{
 "id": "flora:Wheat",
 "type": "flora",
 "confidence": 0.3178,
@@ -1890,18 +1890,18 @@
 "preferred_label": "blé"
 },
 {
-"id": "realia:Temple",
-"type": "realia",
-"confidence": 0.3156,
-"match_method": "canonical",
-"preferred_label": "Temple"
-},
-{
 "id": "flora:Vine",
 "type": "flora",
 "confidence": 0.3156,
 "match_method": "canonical",
 "preferred_label": "vigne"
+},
+{
+"id": "realia:Temple",
+"type": "realia",
+"confidence": 0.3156,
+"match_method": "canonical",
+"preferred_label": "Temple"
 },
 {
 "id": "fauna:Lamb",
@@ -1918,13 +1918,6 @@
 "preferred_label": "Hilkija"
 },
 {
-"id": "person:Joah",
-"type": "person",
-"confidence": 0.2125,
-"match_method": "canonical",
-"preferred_label": "Joach"
-},
-{
 "id": "person:Eliakim.3",
 "type": "person",
 "confidence": 0.2125,
@@ -1932,25 +1925,25 @@
 "preferred_label": "Éliakim"
 },
 {
-"id": "place:Lebanon",
-"type": "place",
-"confidence": 0.2102,
+"id": "person:Joah",
+"type": "person",
+"confidence": 0.2125,
 "match_method": "canonical",
-"preferred_label": "Liban"
+"preferred_label": "Joach"
 },
 {
-"id": "keyterm:Salvation",
-"type": "keyterm",
-"confidence": 0.2102,
-"match_method": "canonical",
-"preferred_label": "salut"
-},
-{
-"id": "person:Shebna",
+"id": "person:Moses",
 "type": "person",
 "confidence": 0.2102,
 "match_method": "canonical",
-"preferred_label": "Schebna"
+"preferred_label": "Moïse"
+},
+{
+"id": "keyterm:Serve",
+"type": "keyterm",
+"confidence": 0.2102,
+"match_method": "canonical",
+"preferred_label": "servir"
 },
 {
 "id": "keyterm:Glory",
@@ -1960,25 +1953,32 @@
 "preferred_label": "gloire"
 },
 {
+"id": "keyterm:Smear",
+"type": "keyterm",
+"confidence": 0.2102,
+"match_method": "canonical",
+"preferred_label": "oindre"
+},
+{
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.2102,
+"match_method": "canonical",
+"preferred_label": "vie"
+},
+{
+"id": "keyterm:Bless",
+"type": "keyterm",
+"confidence": 0.2102,
+"match_method": "canonical",
+"preferred_label": "bénir"
+},
+{
 "id": "keyterm:Holy",
 "type": "keyterm",
 "confidence": 0.2102,
 "match_method": "canonical",
 "preferred_label": "saint"
-},
-{
-"id": "keyterm:PleasingOdor",
-"type": "keyterm",
-"confidence": 0.2102,
-"match_method": "canonical",
-"preferred_label": "odeur agréable"
-},
-{
-"id": "keyterm:Serve",
-"type": "keyterm",
-"confidence": 0.2102,
-"match_method": "canonical",
-"preferred_label": "servir"
 }
 ]
 }
@@ -2088,18 +2088,18 @@
 "preferred_label": "Hiram"
 },
 {
-"id": "person:David",
-"type": "person",
-"confidence": 0.3858,
-"match_method": "canonical",
-"preferred_label": "David"
-},
-{
 "id": "person:Solomon",
 "type": "person",
 "confidence": 0.3858,
 "match_method": "canonical",
 "preferred_label": "Salomon"
+},
+{
+"id": "person:David",
+"type": "person",
+"confidence": 0.3858,
+"match_method": "canonical",
+"preferred_label": "David"
 },
 {
 "id": "group:Pharisee",
@@ -2144,13 +2144,6 @@
 "preferred_label": "grain"
 },
 {
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.3205,
-"match_method": "canonical",
-"preferred_label": "être un disciple"
-},
-{
 "id": "place:Assyria",
 "type": "place",
 "confidence": 0.3205,
@@ -2165,6 +2158,13 @@
 "preferred_label": "Jésus"
 },
 {
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.3205,
+"match_method": "canonical",
+"preferred_label": "être un disciple"
+},
+{
 "id": "flora:Wheat",
 "type": "flora",
 "confidence": 0.3178,
@@ -2172,18 +2172,18 @@
 "preferred_label": "blé"
 },
 {
-"id": "realia:Temple",
-"type": "realia",
-"confidence": 0.3156,
-"match_method": "canonical",
-"preferred_label": "Temple"
-},
-{
 "id": "flora:Vine",
 "type": "flora",
 "confidence": 0.3156,
 "match_method": "canonical",
 "preferred_label": "vigne"
+},
+{
+"id": "realia:Temple",
+"type": "realia",
+"confidence": 0.3156,
+"match_method": "canonical",
+"preferred_label": "Temple"
 },
 {
 "id": "fauna:Lamb",
@@ -2200,13 +2200,6 @@
 "preferred_label": "Hilkija"
 },
 {
-"id": "person:Joah",
-"type": "person",
-"confidence": 0.2125,
-"match_method": "canonical",
-"preferred_label": "Joach"
-},
-{
 "id": "person:Eliakim.3",
 "type": "person",
 "confidence": 0.2125,
@@ -2214,25 +2207,25 @@
 "preferred_label": "Éliakim"
 },
 {
-"id": "place:Lebanon",
-"type": "place",
-"confidence": 0.2102,
+"id": "person:Joah",
+"type": "person",
+"confidence": 0.2125,
 "match_method": "canonical",
-"preferred_label": "Liban"
+"preferred_label": "Joach"
 },
 {
-"id": "keyterm:Salvation",
-"type": "keyterm",
-"confidence": 0.2102,
-"match_method": "canonical",
-"preferred_label": "salut"
-},
-{
-"id": "person:Shebna",
+"id": "person:Moses",
 "type": "person",
 "confidence": 0.2102,
 "match_method": "canonical",
-"preferred_label": "Schebna"
+"preferred_label": "Moïse"
+},
+{
+"id": "keyterm:Serve",
+"type": "keyterm",
+"confidence": 0.2102,
+"match_method": "canonical",
+"preferred_label": "servir"
 },
 {
 "id": "keyterm:Glory",
@@ -2242,25 +2235,32 @@
 "preferred_label": "gloire"
 },
 {
+"id": "keyterm:Smear",
+"type": "keyterm",
+"confidence": 0.2102,
+"match_method": "canonical",
+"preferred_label": "oindre"
+},
+{
+"id": "keyterm:Life",
+"type": "keyterm",
+"confidence": 0.2102,
+"match_method": "canonical",
+"preferred_label": "vie"
+},
+{
+"id": "keyterm:Bless",
+"type": "keyterm",
+"confidence": 0.2102,
+"match_method": "canonical",
+"preferred_label": "bénir"
+},
+{
 "id": "keyterm:Holy",
 "type": "keyterm",
 "confidence": 0.2102,
 "match_method": "canonical",
 "preferred_label": "saint"
-},
-{
-"id": "keyterm:PleasingOdor",
-"type": "keyterm",
-"confidence": 0.2102,
-"match_method": "canonical",
-"preferred_label": "odeur agréable"
-},
-{
-"id": "keyterm:Serve",
-"type": "keyterm",
-"confidence": 0.2102,
-"match_method": "canonical",
-"preferred_label": "servir"
 }
 ]
 }
@@ -2392,6 +2392,18 @@
 "end_ref_usfm": "EZR 6:12"
 },
 {
+"start_ref": "23028023",
+"start_ref_usfm": "ISA 28:23",
+"end_ref": "23028029",
+"end_ref_usfm": "ISA 28:29"
+},
+{
+"start_ref": "23041008",
+"start_ref_usfm": "ISA 41:8",
+"end_ref": "23041016",
+"end_ref_usfm": "ISA 41:16"
+},
+{
 "start_ref": "40003001",
 "start_ref_usfm": "MAT 3:1",
 "end_ref": "40003017",
@@ -2445,210 +2457,210 @@
 {
 "id": "deity:Lord",
 "type": "deity",
-"confidence": 0.4964,
+"confidence": 0.4974,
 "match_method": "canonical",
 "preferred_label": "Éternel"
 },
 {
 "id": "keyterm:Offering",
 "type": "keyterm",
-"confidence": 0.3869,
+"confidence": 0.3852,
 "match_method": "canonical",
 "preferred_label": "offrande"
 },
 {
 "id": "person:David",
 "type": "person",
-"confidence": 0.3856,
+"confidence": 0.3839,
 "match_method": "canonical",
 "preferred_label": "David"
 },
 {
-"id": "person:Pharaoh.4",
-"type": "person",
-"confidence": 0.3719,
-"match_method": "canonical",
-"preferred_label": "Pharaon"
-},
-{
 "id": "person:Israel",
 "type": "person",
-"confidence": 0.3691,
+"confidence": 0.3722,
 "match_method": "canonical",
 "preferred_label": "Israël"
 },
 {
+"id": "person:Pharaoh.4",
+"type": "person",
+"confidence": 0.3709,
+"match_method": "canonical",
+"preferred_label": "Pharaon"
+},
+{
 "id": "person:Moses",
 "type": "person",
-"confidence": 0.3691,
+"confidence": 0.3683,
 "match_method": "canonical",
 "preferred_label": "Moïse"
 },
 {
 "id": "person:Jesus.2",
 "type": "person",
-"confidence": 0.3664,
+"confidence": 0.3657,
 "match_method": "canonical",
 "preferred_label": "Jésus"
 },
 {
 "id": "place:Egypt",
 "type": "place",
-"confidence": 0.365,
+"confidence": 0.3643,
 "match_method": "canonical",
 "preferred_label": "Égypte"
 },
 {
 "id": "deity:Angel",
 "type": "deity",
-"confidence": 0.3637,
+"confidence": 0.363,
 "match_method": "canonical",
 "preferred_label": "Un ange"
 },
 {
 "id": "keyterm:Parable",
 "type": "keyterm",
-"confidence": 0.3635,
+"confidence": 0.3629,
 "match_method": "canonical",
 "preferred_label": "parabole"
 },
 {
 "id": "keyterm:Bless",
 "type": "keyterm",
-"confidence": 0.3623,
+"confidence": 0.3617,
 "match_method": "canonical",
 "preferred_label": "bénir"
 },
 {
 "id": "place:Jerusalem",
 "type": "place",
-"confidence": 0.3623,
+"confidence": 0.3617,
 "match_method": "canonical",
 "preferred_label": "Jérusalem"
 },
 {
 "id": "person:Ornan",
 "type": "person",
-"confidence": 0.3616,
+"confidence": 0.361,
 "match_method": "canonical",
 "preferred_label": "Ornan"
 },
 {
 "id": "keyterm:Baptism",
 "type": "keyterm",
-"confidence": 0.3616,
+"confidence": 0.361,
 "match_method": "canonical",
 "preferred_label": "baptême"
 },
 {
 "id": "person:Aaron",
 "type": "person",
-"confidence": 0.3609,
+"confidence": 0.3604,
 "match_method": "canonical",
 "preferred_label": "Aaron"
 },
 {
-"id": "person:Gideon",
-"type": "person",
-"confidence": 0.3602,
-"match_method": "canonical",
-"preferred_label": "Gédéon"
-},
-{
-"id": "person:Hiram",
-"type": "person",
-"confidence": 0.3602,
-"match_method": "canonical",
-"preferred_label": "Hiram"
-},
-{
 "id": "person:John",
 "type": "person",
-"confidence": 0.3602,
+"confidence": 0.3597,
 "match_method": "canonical",
 "preferred_label": "Jean"
 },
 {
+"id": "person:Hiram",
+"type": "person",
+"confidence": 0.3597,
+"match_method": "canonical",
+"preferred_label": "Hiram"
+},
+{
+"id": "person:Gideon",
+"type": "person",
+"confidence": 0.3597,
+"match_method": "canonical",
+"preferred_label": "Gédéon"
+},
+{
 "id": "keyterm:PleasingOdor",
 "type": "keyterm",
-"confidence": 0.3596,
+"confidence": 0.3591,
 "match_method": "canonical",
 "preferred_label": "odeur agréable"
 },
 {
+"id": "keyterm:Holy",
+"type": "keyterm",
+"confidence": 0.3591,
+"match_method": "canonical",
+"preferred_label": "saint"
+},
+{
+"id": "keyterm:Fear",
+"type": "keyterm",
+"confidence": 0.3591,
+"match_method": "canonical",
+"preferred_label": "crainte"
+},
+{
 "id": "keyterm:Heaven",
 "type": "keyterm",
-"confidence": 0.3596,
+"confidence": 0.3591,
 "match_method": "canonical",
 "preferred_label": "ciel"
 },
 {
 "id": "person:Solomon",
 "type": "person",
-"confidence": 0.3596,
+"confidence": 0.3591,
 "match_method": "canonical",
 "preferred_label": "Salomon"
 },
 {
 "id": "person:Absalom",
 "type": "person",
-"confidence": 0.3582,
+"confidence": 0.3578,
 "match_method": "canonical",
 "preferred_label": "Absalom"
 },
 {
 "id": "place:Jordan",
 "type": "place",
-"confidence": 0.3574,
+"confidence": 0.3571,
 "match_method": "canonical",
 "preferred_label": "Jourdain"
 },
 {
-"id": "place:Nile",
-"type": "place",
-"confidence": 0.3568,
-"match_method": "canonical",
-"preferred_label": "Nil"
-},
-{
-"id": "keyterm:Holy",
-"type": "keyterm",
-"confidence": 0.3568,
-"match_method": "canonical",
-"preferred_label": "saint"
-},
-{
-"id": "person:Joseph.10",
+"id": "person:Saul.2",
 "type": "person",
-"confidence": 0.3568,
+"confidence": 0.3565,
 "match_method": "canonical",
-"preferred_label": "Joseph"
+"preferred_label": "Saül"
 },
 {
 "id": "person:Hezekiah",
 "type": "person",
-"confidence": 0.3568,
+"confidence": 0.3565,
 "match_method": "canonical",
 "preferred_label": "Ézéchias"
 },
 {
-"id": "keyterm:Glory",
-"type": "keyterm",
-"confidence": 0.3568,
+"id": "place:Nile",
+"type": "place",
+"confidence": 0.3565,
 "match_method": "canonical",
-"preferred_label": "gloire"
+"preferred_label": "Nil"
 },
 {
 "id": "keyterm:Ability",
 "type": "keyterm",
-"confidence": 0.3568,
+"confidence": 0.3565,
 "match_method": "canonical",
 "preferred_label": "capacité"
 },
 {
 "id": "person:Samson",
 "type": "person",
-"confidence": 0.3568,
+"confidence": 0.3565,
 "match_method": "canonical",
 "preferred_label": "Samson"
 }
@@ -2725,13 +2737,6 @@
 "preferred_label": "Béthanie"
 },
 {
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.2474,
-"match_method": "canonical",
-"preferred_label": "être un disciple"
-},
-{
 "id": "keyterm:Name",
 "type": "keyterm",
 "confidence": 0.2474,
@@ -2739,18 +2744,25 @@
 "preferred_label": "nom"
 },
 {
-"id": "group:GenericGroup",
-"type": "group",
-"confidence": 0.2474,
-"match_method": "canonical",
-"preferred_label": "Un groupe de personnes"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.2474,
 "match_method": "canonical",
 "preferred_label": "Éternel"
+},
+{
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.2474,
+"match_method": "canonical",
+"preferred_label": "être un disciple"
+},
+{
+"id": "group:GenericGroup",
+"type": "group",
+"confidence": 0.2474,
+"match_method": "canonical",
+"preferred_label": "Un groupe de personnes"
 },
 {
 "id": "realia:Cloak",
@@ -2767,18 +2779,25 @@
 "preferred_label": "Bethphagé"
 },
 {
+"id": "keyterm:Resurrection",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "résurrection"
+},
+{
+"id": "keyterm:Height",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "hauteur"
+},
+{
 "id": "keyterm:Example",
 "type": "keyterm",
 "confidence": 0.1737,
 "match_method": "canonical",
 "preferred_label": "symbole"
-},
-{
-"id": "person:David",
-"type": "person",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "David"
 },
 {
 "id": "keyterm:Glory",
@@ -2795,18 +2814,18 @@
 "preferred_label": "Israël"
 },
 {
+"id": "keyterm:Kingdom",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "royaume"
+},
+{
 "id": "keyterm:Fear",
 "type": "keyterm",
 "confidence": 0.1737,
 "match_method": "canonical",
 "preferred_label": "crainte"
-},
-{
-"id": "keyterm:BearWitness",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "rendre témoignage"
 },
 {
 "id": "person:Lazarus.2",
@@ -2816,20 +2835,6 @@
 "preferred_label": "Lazare"
 },
 {
-"id": "keyterm:Height",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "hauteur"
-},
-{
-"id": "group:Pharisee",
-"type": "group",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "Pharisiens"
-},
-{
 "id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.1737,
@@ -2837,25 +2842,32 @@
 "preferred_label": "capacité"
 },
 {
-"id": "keyterm:Kingdom",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "royaume"
-},
-{
-"id": "keyterm:Resurrection",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "résurrection"
-},
-{
 "id": "group:ReligiousOfficials",
 "type": "group",
 "confidence": 0.1737,
 "match_method": "canonical",
 "preferred_label": "responsables religieux"
+},
+{
+"id": "keyterm:BearWitness",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "rendre témoignage"
+},
+{
+"id": "person:David",
+"type": "person",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "David"
+},
+{
+"id": "group:Pharisee",
+"type": "group",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "Pharisiens"
 },
 {
 "id": "flora:Rush",
@@ -2872,18 +2884,18 @@
 "preferred_label": "palmier dattier"
 },
 {
-"id": "realia:Grave",
-"type": "realia",
-"confidence": 0.1137,
-"match_method": "canonical",
-"preferred_label": "tombeau"
-},
-{
 "id": "flora:OliveTree",
 "type": "flora",
 "confidence": 0.1137,
 "match_method": "canonical",
 "preferred_label": "olivier"
+},
+{
+"id": "realia:Grave",
+"type": "realia",
+"confidence": 0.1137,
+"match_method": "canonical",
+"preferred_label": "tombeau"
 },
 {
 "id": "realia:Temple",
@@ -2965,13 +2977,6 @@
 "preferred_label": "Béthanie"
 },
 {
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.2474,
-"match_method": "canonical",
-"preferred_label": "être un disciple"
-},
-{
 "id": "keyterm:Name",
 "type": "keyterm",
 "confidence": 0.2474,
@@ -2979,18 +2984,25 @@
 "preferred_label": "nom"
 },
 {
-"id": "group:GenericGroup",
-"type": "group",
-"confidence": 0.2474,
-"match_method": "canonical",
-"preferred_label": "Un groupe de personnes"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.2474,
 "match_method": "canonical",
 "preferred_label": "Éternel"
+},
+{
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.2474,
+"match_method": "canonical",
+"preferred_label": "être un disciple"
+},
+{
+"id": "group:GenericGroup",
+"type": "group",
+"confidence": 0.2474,
+"match_method": "canonical",
+"preferred_label": "Un groupe de personnes"
 },
 {
 "id": "realia:Cloak",
@@ -3007,18 +3019,25 @@
 "preferred_label": "Bethphagé"
 },
 {
+"id": "keyterm:Resurrection",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "résurrection"
+},
+{
+"id": "keyterm:Height",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "hauteur"
+},
+{
 "id": "keyterm:Example",
 "type": "keyterm",
 "confidence": 0.1737,
 "match_method": "canonical",
 "preferred_label": "symbole"
-},
-{
-"id": "person:David",
-"type": "person",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "David"
 },
 {
 "id": "keyterm:Glory",
@@ -3035,18 +3054,18 @@
 "preferred_label": "Israël"
 },
 {
+"id": "keyterm:Kingdom",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "royaume"
+},
+{
 "id": "keyterm:Fear",
 "type": "keyterm",
 "confidence": 0.1737,
 "match_method": "canonical",
 "preferred_label": "crainte"
-},
-{
-"id": "keyterm:BearWitness",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "rendre témoignage"
 },
 {
 "id": "person:Lazarus.2",
@@ -3056,20 +3075,6 @@
 "preferred_label": "Lazare"
 },
 {
-"id": "keyterm:Height",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "hauteur"
-},
-{
-"id": "group:Pharisee",
-"type": "group",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "Pharisiens"
-},
-{
 "id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.1737,
@@ -3077,25 +3082,32 @@
 "preferred_label": "capacité"
 },
 {
-"id": "keyterm:Kingdom",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "royaume"
-},
-{
-"id": "keyterm:Resurrection",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "résurrection"
-},
-{
 "id": "group:ReligiousOfficials",
 "type": "group",
 "confidence": 0.1737,
 "match_method": "canonical",
 "preferred_label": "responsables religieux"
+},
+{
+"id": "keyterm:BearWitness",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "rendre témoignage"
+},
+{
+"id": "person:David",
+"type": "person",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "David"
+},
+{
+"id": "group:Pharisee",
+"type": "group",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "Pharisiens"
 },
 {
 "id": "flora:Rush",
@@ -3112,18 +3124,18 @@
 "preferred_label": "palmier dattier"
 },
 {
-"id": "realia:Grave",
-"type": "realia",
-"confidence": 0.1137,
-"match_method": "canonical",
-"preferred_label": "tombeau"
-},
-{
 "id": "flora:OliveTree",
 "type": "flora",
 "confidence": 0.1137,
 "match_method": "canonical",
 "preferred_label": "olivier"
+},
+{
+"id": "realia:Grave",
+"type": "realia",
+"confidence": 0.1137,
+"match_method": "canonical",
+"preferred_label": "tombeau"
 },
 {
 "id": "realia:Temple",
@@ -3178,18 +3190,18 @@
 "preferred_label": "Temple"
 },
 {
-"id": "group:Pharisee",
-"type": "group",
-"confidence": 0.2643,
-"match_method": "canonical",
-"preferred_label": "Pharisiens"
-},
-{
 "id": "keyterm:Disciple",
 "type": "keyterm",
 "confidence": 0.2643,
 "match_method": "canonical",
 "preferred_label": "être un disciple"
+},
+{
+"id": "group:Pharisee",
+"type": "group",
+"confidence": 0.2643,
+"match_method": "canonical",
+"preferred_label": "Pharisiens"
 },
 {
 "id": "fauna:Lamb",
@@ -3199,13 +3211,6 @@
 "preferred_label": "agneau"
 },
 {
-"id": "keyterm:Defilement",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "souillure"
-},
-{
 "id": "person:David",
 "type": "person",
 "confidence": 0.1821,
@@ -3213,11 +3218,11 @@
 "preferred_label": "David"
 },
 {
-"id": "keyterm:Offering",
+"id": "keyterm:Law",
 "type": "keyterm",
 "confidence": 0.1821,
 "match_method": "canonical",
-"preferred_label": "offrande"
+"preferred_label": "loi"
 },
 {
 "id": "keyterm:Mercy",
@@ -3225,6 +3230,13 @@
 "confidence": 0.1821,
 "match_method": "canonical",
 "preferred_label": "pitié"
+},
+{
+"id": "keyterm:Offering",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "offrande"
 },
 {
 "id": "deity:Lord",
@@ -3241,6 +3253,13 @@
 "preferred_label": "Jésus"
 },
 {
+"id": "keyterm:Defilement",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "souillure"
+},
+{
 "id": "keyterm:Condemn",
 "type": "keyterm",
 "confidence": 0.1821,
@@ -3248,25 +3267,11 @@
 "preferred_label": "condamner"
 },
 {
-"id": "keyterm:Law",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "loi"
-},
-{
 "id": "flora:Wheat",
 "type": "flora",
 "confidence": 0.1364,
 "match_method": "canonical",
 "preferred_label": "blé"
-},
-{
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.1221,
-"match_method": "canonical",
-"preferred_label": "maison"
 },
 {
 "id": "flora:Grain",
@@ -3281,6 +3286,13 @@
 "confidence": 0.1221,
 "match_method": "canonical",
 "preferred_label": "synagogue"
+},
+{
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.1221,
+"match_method": "canonical",
+"preferred_label": "maison"
 }
 ]
 }
@@ -3328,18 +3340,18 @@
 "preferred_label": "Temple"
 },
 {
-"id": "group:Pharisee",
-"type": "group",
-"confidence": 0.2643,
-"match_method": "canonical",
-"preferred_label": "Pharisiens"
-},
-{
 "id": "keyterm:Disciple",
 "type": "keyterm",
 "confidence": 0.2643,
 "match_method": "canonical",
 "preferred_label": "être un disciple"
+},
+{
+"id": "group:Pharisee",
+"type": "group",
+"confidence": 0.2643,
+"match_method": "canonical",
+"preferred_label": "Pharisiens"
 },
 {
 "id": "fauna:Lamb",
@@ -3349,13 +3361,6 @@
 "preferred_label": "agneau"
 },
 {
-"id": "keyterm:Defilement",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "souillure"
-},
-{
 "id": "person:David",
 "type": "person",
 "confidence": 0.1821,
@@ -3363,11 +3368,11 @@
 "preferred_label": "David"
 },
 {
-"id": "keyterm:Offering",
+"id": "keyterm:Law",
 "type": "keyterm",
 "confidence": 0.1821,
 "match_method": "canonical",
-"preferred_label": "offrande"
+"preferred_label": "loi"
 },
 {
 "id": "keyterm:Mercy",
@@ -3375,6 +3380,13 @@
 "confidence": 0.1821,
 "match_method": "canonical",
 "preferred_label": "pitié"
+},
+{
+"id": "keyterm:Offering",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "offrande"
 },
 {
 "id": "deity:Lord",
@@ -3391,6 +3403,13 @@
 "preferred_label": "Jésus"
 },
 {
+"id": "keyterm:Defilement",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "souillure"
+},
+{
 "id": "keyterm:Condemn",
 "type": "keyterm",
 "confidence": 0.1821,
@@ -3398,25 +3417,11 @@
 "preferred_label": "condamner"
 },
 {
-"id": "keyterm:Law",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "loi"
-},
-{
 "id": "flora:Wheat",
 "type": "flora",
 "confidence": 0.1364,
 "match_method": "canonical",
 "preferred_label": "blé"
-},
-{
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.1221,
-"match_method": "canonical",
-"preferred_label": "maison"
 },
 {
 "id": "flora:Grain",
@@ -3431,6 +3436,13 @@
 "confidence": 0.1221,
 "match_method": "canonical",
 "preferred_label": "synagogue"
+},
+{
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.1221,
+"match_method": "canonical",
+"preferred_label": "maison"
 }
 ]
 }
@@ -3478,18 +3490,18 @@
 "preferred_label": "Temple"
 },
 {
-"id": "group:Pharisee",
-"type": "group",
-"confidence": 0.2643,
-"match_method": "canonical",
-"preferred_label": "Pharisiens"
-},
-{
 "id": "keyterm:Disciple",
 "type": "keyterm",
 "confidence": 0.2643,
 "match_method": "canonical",
 "preferred_label": "être un disciple"
+},
+{
+"id": "group:Pharisee",
+"type": "group",
+"confidence": 0.2643,
+"match_method": "canonical",
+"preferred_label": "Pharisiens"
 },
 {
 "id": "fauna:Lamb",
@@ -3499,13 +3511,6 @@
 "preferred_label": "agneau"
 },
 {
-"id": "keyterm:Defilement",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "souillure"
-},
-{
 "id": "person:David",
 "type": "person",
 "confidence": 0.1821,
@@ -3513,11 +3518,11 @@
 "preferred_label": "David"
 },
 {
-"id": "keyterm:Offering",
+"id": "keyterm:Law",
 "type": "keyterm",
 "confidence": 0.1821,
 "match_method": "canonical",
-"preferred_label": "offrande"
+"preferred_label": "loi"
 },
 {
 "id": "keyterm:Mercy",
@@ -3525,6 +3530,13 @@
 "confidence": 0.1821,
 "match_method": "canonical",
 "preferred_label": "pitié"
+},
+{
+"id": "keyterm:Offering",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "offrande"
 },
 {
 "id": "deity:Lord",
@@ -3541,6 +3553,13 @@
 "preferred_label": "Jésus"
 },
 {
+"id": "keyterm:Defilement",
+"type": "keyterm",
+"confidence": 0.1821,
+"match_method": "canonical",
+"preferred_label": "souillure"
+},
+{
 "id": "keyterm:Condemn",
 "type": "keyterm",
 "confidence": 0.1821,
@@ -3548,25 +3567,11 @@
 "preferred_label": "condamner"
 },
 {
-"id": "keyterm:Law",
-"type": "keyterm",
-"confidence": 0.1821,
-"match_method": "canonical",
-"preferred_label": "loi"
-},
-{
 "id": "flora:Wheat",
 "type": "flora",
 "confidence": 0.1364,
 "match_method": "canonical",
 "preferred_label": "blé"
-},
-{
-"id": "realia:House",
-"type": "realia",
-"confidence": 0.1221,
-"match_method": "canonical",
-"preferred_label": "maison"
 },
 {
 "id": "flora:Grain",
@@ -3581,6 +3586,13 @@
 "confidence": 0.1221,
 "match_method": "canonical",
 "preferred_label": "synagogue"
+},
+{
+"id": "realia:House",
+"type": "realia",
+"confidence": 0.1221,
+"match_method": "canonical",
+"preferred_label": "maison"
 }
 ]
 }
@@ -3735,18 +3747,18 @@
 "preferred_label": "autel de pierre"
 },
 {
-"id": "realia:Altar",
-"type": "realia",
-"confidence": 0.3384,
-"match_method": "canonical",
-"preferred_label": "autel"
-},
-{
 "id": "fauna:Bull",
 "type": "fauna",
 "confidence": 0.3384,
 "match_method": "canonical",
 "preferred_label": "gros bétail"
+},
+{
+"id": "realia:Altar",
+"type": "realia",
+"confidence": 0.3384,
+"match_method": "canonical",
+"preferred_label": "autel"
 },
 {
 "id": "realia:TentOfMeeting",
@@ -3763,13 +3775,6 @@
 "preferred_label": "Égypte"
 },
 {
-"id": "fauna:Donkey",
-"type": "fauna",
-"confidence": 0.3142,
-"match_method": "canonical",
-"preferred_label": "âne"
-},
-{
 "id": "fauna:Lamb",
 "type": "fauna",
 "confidence": 0.3142,
@@ -3777,11 +3782,11 @@
 "preferred_label": "agneau"
 },
 {
-"id": "place:Carmel",
-"type": "place",
-"confidence": 0.2667,
+"id": "fauna:Donkey",
+"type": "fauna",
+"confidence": 0.3142,
 "match_method": "canonical",
-"preferred_label": "Carmel"
+"preferred_label": "âne"
 },
 {
 "id": "keyterm:PleasingOdor",
@@ -3791,11 +3796,11 @@
 "preferred_label": "odeur agréable"
 },
 {
-"id": "deity:Angel",
-"type": "deity",
-"confidence": 0.2645,
+"id": "place:Carmel",
+"type": "place",
+"confidence": 0.2667,
 "match_method": "canonical",
-"preferred_label": "Un ange"
+"preferred_label": "Carmel"
 },
 {
 "id": "keyterm:Appease",
@@ -3805,25 +3810,18 @@
 "preferred_label": "apaiser"
 },
 {
+"id": "deity:Angel",
+"type": "deity",
+"confidence": 0.2645,
+"match_method": "canonical",
+"preferred_label": "Un ange"
+},
+{
 "id": "realia:Prison",
 "type": "realia",
 "confidence": 0.2594,
 "match_method": "canonical",
 "preferred_label": "prison"
-},
-{
-"id": "person:Levi.3",
-"type": "person",
-"confidence": 0.2097,
-"match_method": "canonical",
-"preferred_label": "Lévi"
-},
-{
-"id": "keyterm:IntactState",
-"type": "keyterm",
-"confidence": 0.2097,
-"match_method": "canonical",
-"preferred_label": "paix"
 },
 {
 "id": "keyterm:Always",
@@ -3833,6 +3831,13 @@
 "preferred_label": "toujours"
 },
 {
+"id": "person:Levi.3",
+"type": "person",
+"confidence": 0.2097,
+"match_method": "canonical",
+"preferred_label": "Lévi"
+},
+{
 "id": "keyterm:Just",
 "type": "keyterm",
 "confidence": 0.2097,
@@ -3840,11 +3845,18 @@
 "preferred_label": "être juste"
 },
 {
-"id": "group:Levi",
-"type": "group",
+"id": "keyterm:Sin",
+"type": "keyterm",
 "confidence": 0.2097,
 "match_method": "canonical",
-"preferred_label": "tribu de Lévi"
+"preferred_label": "pécher"
+},
+{
+"id": "keyterm:Surely",
+"type": "keyterm",
+"confidence": 0.2097,
+"match_method": "canonical",
+"preferred_label": "certainement !"
 }
 ]
 }
@@ -3999,18 +4011,18 @@
 "preferred_label": "autel de pierre"
 },
 {
-"id": "realia:Altar",
-"type": "realia",
-"confidence": 0.3384,
-"match_method": "canonical",
-"preferred_label": "autel"
-},
-{
 "id": "fauna:Bull",
 "type": "fauna",
 "confidence": 0.3384,
 "match_method": "canonical",
 "preferred_label": "gros bétail"
+},
+{
+"id": "realia:Altar",
+"type": "realia",
+"confidence": 0.3384,
+"match_method": "canonical",
+"preferred_label": "autel"
 },
 {
 "id": "realia:TentOfMeeting",
@@ -4027,13 +4039,6 @@
 "preferred_label": "Égypte"
 },
 {
-"id": "fauna:Donkey",
-"type": "fauna",
-"confidence": 0.3142,
-"match_method": "canonical",
-"preferred_label": "âne"
-},
-{
 "id": "fauna:Lamb",
 "type": "fauna",
 "confidence": 0.3142,
@@ -4041,11 +4046,11 @@
 "preferred_label": "agneau"
 },
 {
-"id": "place:Carmel",
-"type": "place",
-"confidence": 0.2667,
+"id": "fauna:Donkey",
+"type": "fauna",
+"confidence": 0.3142,
 "match_method": "canonical",
-"preferred_label": "Carmel"
+"preferred_label": "âne"
 },
 {
 "id": "keyterm:PleasingOdor",
@@ -4055,11 +4060,11 @@
 "preferred_label": "odeur agréable"
 },
 {
-"id": "deity:Angel",
-"type": "deity",
-"confidence": 0.2645,
+"id": "place:Carmel",
+"type": "place",
+"confidence": 0.2667,
 "match_method": "canonical",
-"preferred_label": "Un ange"
+"preferred_label": "Carmel"
 },
 {
 "id": "keyterm:Appease",
@@ -4069,25 +4074,18 @@
 "preferred_label": "apaiser"
 },
 {
+"id": "deity:Angel",
+"type": "deity",
+"confidence": 0.2645,
+"match_method": "canonical",
+"preferred_label": "Un ange"
+},
+{
 "id": "realia:Prison",
 "type": "realia",
 "confidence": 0.2594,
 "match_method": "canonical",
 "preferred_label": "prison"
-},
-{
-"id": "person:Levi.3",
-"type": "person",
-"confidence": 0.2097,
-"match_method": "canonical",
-"preferred_label": "Lévi"
-},
-{
-"id": "keyterm:IntactState",
-"type": "keyterm",
-"confidence": 0.2097,
-"match_method": "canonical",
-"preferred_label": "paix"
 },
 {
 "id": "keyterm:Always",
@@ -4097,6 +4095,13 @@
 "preferred_label": "toujours"
 },
 {
+"id": "person:Levi.3",
+"type": "person",
+"confidence": 0.2097,
+"match_method": "canonical",
+"preferred_label": "Lévi"
+},
+{
 "id": "keyterm:Just",
 "type": "keyterm",
 "confidence": 0.2097,
@@ -4104,11 +4109,18 @@
 "preferred_label": "être juste"
 },
 {
-"id": "group:Levi",
-"type": "group",
+"id": "keyterm:Sin",
+"type": "keyterm",
 "confidence": 0.2097,
 "match_method": "canonical",
-"preferred_label": "tribu de Lévi"
+"preferred_label": "pécher"
+},
+{
+"id": "keyterm:Surely",
+"type": "keyterm",
+"confidence": 0.2097,
+"match_method": "canonical",
+"preferred_label": "certainement !"
 }
 ]
 }
@@ -4149,11 +4161,25 @@
 "preferred_label": "décider"
 },
 {
+"id": "keyterm:Law",
+"type": "keyterm",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "loi"
+},
+{
 "id": "keyterm:Judgment",
 "type": "keyterm",
 "confidence": 0.1875,
 "match_method": "canonical",
 "preferred_label": "jugement"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "Éternel"
 },
 {
 "id": "keyterm:Heaven",
@@ -4170,25 +4196,11 @@
 "preferred_label": "saint"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "Éternel"
-},
-{
-"id": "keyterm:Law",
-"type": "keyterm",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "loi"
-},
-{
-"id": "fauna:Snake",
+"id": "fauna:Dog",
 "type": "fauna",
 "confidence": 0.1275,
 "match_method": "canonical",
-"preferred_label": "serpent"
+"preferred_label": "chien"
 },
 {
 "id": "fauna:Fish",
@@ -4205,18 +4217,18 @@
 "preferred_label": "chacal"
 },
 {
-"id": "fauna:Dog",
-"type": "fauna",
-"confidence": 0.1275,
-"match_method": "canonical",
-"preferred_label": "chien"
-},
-{
 "id": "fauna:Pig",
 "type": "fauna",
 "confidence": 0.1275,
 "match_method": "canonical",
 "preferred_label": "porc"
+},
+{
+"id": "fauna:Snake",
+"type": "fauna",
+"confidence": 0.1275,
+"match_method": "canonical",
+"preferred_label": "serpent"
 }
 ]
 }
@@ -4257,11 +4269,25 @@
 "preferred_label": "décider"
 },
 {
+"id": "keyterm:Law",
+"type": "keyterm",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "loi"
+},
+{
 "id": "keyterm:Judgment",
 "type": "keyterm",
 "confidence": 0.1875,
 "match_method": "canonical",
 "preferred_label": "jugement"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "Éternel"
 },
 {
 "id": "keyterm:Heaven",
@@ -4278,25 +4304,11 @@
 "preferred_label": "saint"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "Éternel"
-},
-{
-"id": "keyterm:Law",
-"type": "keyterm",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "loi"
-},
-{
-"id": "fauna:Snake",
+"id": "fauna:Dog",
 "type": "fauna",
 "confidence": 0.1275,
 "match_method": "canonical",
-"preferred_label": "serpent"
+"preferred_label": "chien"
 },
 {
 "id": "fauna:Fish",
@@ -4313,18 +4325,18 @@
 "preferred_label": "chacal"
 },
 {
-"id": "fauna:Dog",
-"type": "fauna",
-"confidence": 0.1275,
-"match_method": "canonical",
-"preferred_label": "chien"
-},
-{
 "id": "fauna:Pig",
 "type": "fauna",
 "confidence": 0.1275,
 "match_method": "canonical",
 "preferred_label": "porc"
+},
+{
+"id": "fauna:Snake",
+"type": "fauna",
+"confidence": 0.1275,
+"match_method": "canonical",
+"preferred_label": "serpent"
 }
 ]
 }
@@ -4365,11 +4377,25 @@
 "preferred_label": "décider"
 },
 {
+"id": "keyterm:Law",
+"type": "keyterm",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "loi"
+},
+{
 "id": "keyterm:Judgment",
 "type": "keyterm",
 "confidence": 0.1875,
 "match_method": "canonical",
 "preferred_label": "jugement"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.1875,
+"match_method": "canonical",
+"preferred_label": "Éternel"
 },
 {
 "id": "keyterm:Heaven",
@@ -4386,25 +4412,11 @@
 "preferred_label": "saint"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "Éternel"
-},
-{
-"id": "keyterm:Law",
-"type": "keyterm",
-"confidence": 0.1875,
-"match_method": "canonical",
-"preferred_label": "loi"
-},
-{
-"id": "fauna:Snake",
+"id": "fauna:Dog",
 "type": "fauna",
 "confidence": 0.1275,
 "match_method": "canonical",
-"preferred_label": "serpent"
+"preferred_label": "chien"
 },
 {
 "id": "fauna:Fish",
@@ -4421,18 +4433,18 @@
 "preferred_label": "chacal"
 },
 {
-"id": "fauna:Dog",
-"type": "fauna",
-"confidence": 0.1275,
-"match_method": "canonical",
-"preferred_label": "chien"
-},
-{
 "id": "fauna:Pig",
 "type": "fauna",
 "confidence": 0.1275,
 "match_method": "canonical",
 "preferred_label": "porc"
+},
+{
+"id": "fauna:Snake",
+"type": "fauna",
+"confidence": 0.1275,
+"match_method": "canonical",
+"preferred_label": "serpent"
 }
 ]
 }
