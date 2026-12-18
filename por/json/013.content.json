@@ -83,18 +83,18 @@
 "preferred_label": "Macedônia"
 },
 {
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.3891,
-"match_method": "canonical",
-"preferred_label": "SENHOR"
-},
-{
 "id": "person:Jesus.2",
 "type": "person",
 "confidence": 0.3891,
 "match_method": "canonical",
 "preferred_label": "Jesus"
+},
+{
+"id": "deity:Lord",
+"type": "deity",
+"confidence": 0.3891,
+"match_method": "canonical",
+"preferred_label": "SENHOR"
 },
 {
 "id": "keyterm:Name",
@@ -104,11 +104,11 @@
 "preferred_label": "nome"
 },
 {
-"id": "keyterm:Disciple",
+"id": "keyterm:AskFor",
 "type": "keyterm",
 "confidence": 0.3826,
 "match_method": "canonical",
-"preferred_label": "ser discípulo"
+"preferred_label": "rogar"
 },
 {
 "id": "place:Jerusalem",
@@ -118,11 +118,11 @@
 "preferred_label": "Jerusalém"
 },
 {
-"id": "keyterm:AskFor",
+"id": "keyterm:Disciple",
 "type": "keyterm",
 "confidence": 0.3826,
 "match_method": "canonical",
-"preferred_label": "rogar"
+"preferred_label": "ser discípulo"
 },
 {
 "id": "realia:Ship",
@@ -146,13 +146,6 @@
 "preferred_label": "Ásia"
 },
 {
-"id": "person:Barnabas",
-"type": "person",
-"confidence": 0.3261,
-"match_method": "canonical",
-"preferred_label": "Barnabé"
-},
-{
 "id": "deity:HolySpirit",
 "type": "deity",
 "confidence": 0.3261,
@@ -165,6 +158,13 @@
 "confidence": 0.3261,
 "match_method": "canonical",
 "preferred_label": "Chipre"
+},
+{
+"id": "person:Barnabas",
+"type": "person",
+"confidence": 0.3261,
+"match_method": "canonical",
+"preferred_label": "Barnabé"
 },
 {
 "id": "place:Damascus",
@@ -209,25 +209,11 @@
 "preferred_label": "Templo"
 },
 {
-"id": "place:Miletus",
-"type": "place",
-"confidence": 0.2188,
-"match_method": "canonical",
-"preferred_label": "Mileto"
-},
-{
 "id": "place:Philippi",
 "type": "place",
 "confidence": 0.2188,
 "match_method": "canonical",
 "preferred_label": "Filipos"
-},
-{
-"id": "person:Julius",
-"type": "person",
-"confidence": 0.2188,
-"match_method": "canonical",
-"preferred_label": "Júlio"
 },
 {
 "id": "place:Cilicia",
@@ -237,11 +223,18 @@
 "preferred_label": "Cilícia"
 },
 {
-"id": "place:Mysia",
+"id": "place:Miletus",
 "type": "place",
-"confidence": 0.2159,
+"confidence": 0.2188,
 "match_method": "canonical",
-"preferred_label": "Mísia"
+"preferred_label": "Mileto"
+},
+{
+"id": "person:Julius",
+"type": "person",
+"confidence": 0.2188,
+"match_method": "canonical",
+"preferred_label": "Júlio"
 },
 {
 "id": "place:Caesarea",
@@ -249,20 +242,6 @@
 "confidence": 0.2159,
 "match_method": "canonical",
 "preferred_label": "Cesareia"
-},
-{
-"id": "place:Greece",
-"type": "place",
-"confidence": 0.2159,
-"match_method": "canonical",
-"preferred_label": "Grécia"
-},
-{
-"id": "place:Tyre",
-"type": "place",
-"confidence": 0.2159,
-"match_method": "canonical",
-"preferred_label": "Tiro"
 },
 {
 "id": "place:Italy",
@@ -277,6 +256,27 @@
 "confidence": 0.2159,
 "match_method": "canonical",
 "preferred_label": "Marcos"
+},
+{
+"id": "place:Ephesus",
+"type": "place",
+"confidence": 0.2159,
+"match_method": "canonical",
+"preferred_label": "Éfeso"
+},
+{
+"id": "place:Pamphylia",
+"type": "place",
+"confidence": 0.2159,
+"match_method": "canonical",
+"preferred_label": "Panfília"
+},
+{
+"id": "place:Assos",
+"type": "place",
+"confidence": 0.2159,
+"match_method": "canonical",
+"preferred_label": "Assôs"
 }
 ]
 }
@@ -331,48 +331,6 @@
 "preferred_label": "navio"
 },
 {
-"id": "place:Crete",
-"type": "place",
-"confidence": 0.2313,
-"match_method": "canonical",
-"preferred_label": "Creta"
-},
-{
-"id": "place:FairHavens",
-"type": "place",
-"confidence": 0.2313,
-"match_method": "canonical",
-"preferred_label": "Bons Portos"
-},
-{
-"id": "place:Adramyttium",
-"type": "place",
-"confidence": 0.2313,
-"match_method": "canonical",
-"preferred_label": "Adramítio"
-},
-{
-"id": "place:Pamphylia",
-"type": "place",
-"confidence": 0.2313,
-"match_method": "canonical",
-"preferred_label": "Panfília"
-},
-{
-"id": "place:Asia",
-"type": "place",
-"confidence": 0.2313,
-"match_method": "canonical",
-"preferred_label": "Ásia"
-},
-{
-"id": "person:Aristarchus",
-"type": "person",
-"confidence": 0.2313,
-"match_method": "canonical",
-"preferred_label": "Aristarco"
-},
-{
 "id": "place:Salmone",
 "type": "place",
 "confidence": 0.2313,
@@ -380,11 +338,11 @@
 "preferred_label": "Salmona"
 },
 {
-"id": "place:Lasea",
+"id": "place:Adramyttium",
 "type": "place",
 "confidence": 0.2313,
 "match_method": "canonical",
-"preferred_label": "Laseia"
+"preferred_label": "Adramítio"
 },
 {
 "id": "place:Cnidus",
@@ -401,6 +359,48 @@
 "preferred_label": "Augusto"
 },
 {
+"id": "place:Alexandria",
+"type": "place",
+"confidence": 0.2313,
+"match_method": "canonical",
+"preferred_label": "Alexandria"
+},
+{
+"id": "place:Crete",
+"type": "place",
+"confidence": 0.2313,
+"match_method": "canonical",
+"preferred_label": "Creta"
+},
+{
+"id": "person:Aristarchus",
+"type": "person",
+"confidence": 0.2313,
+"match_method": "canonical",
+"preferred_label": "Aristarco"
+},
+{
+"id": "place:Pamphylia",
+"type": "place",
+"confidence": 0.2313,
+"match_method": "canonical",
+"preferred_label": "Panfília"
+},
+{
+"id": "place:Myra",
+"type": "place",
+"confidence": 0.2313,
+"match_method": "canonical",
+"preferred_label": "Mirra"
+},
+{
+"id": "place:Sidon",
+"type": "place",
+"confidence": 0.2313,
+"match_method": "canonical",
+"preferred_label": "Sidom"
+},
+{
 "id": "place:Lycia",
 "type": "place",
 "confidence": 0.2313,
@@ -415,32 +415,39 @@
 "preferred_label": "Cilícia"
 },
 {
-"id": "place:Alexandria",
+"id": "place:Lasea",
 "type": "place",
 "confidence": 0.2313,
 "match_method": "canonical",
-"preferred_label": "Alexandria"
+"preferred_label": "Laseia"
 },
 {
-"id": "place:Sidon",
+"id": "place:Asia",
 "type": "place",
 "confidence": 0.2313,
 "match_method": "canonical",
-"preferred_label": "Sidom"
+"preferred_label": "Ásia"
 },
 {
-"id": "place:Myra",
+"id": "place:FairHavens",
 "type": "place",
 "confidence": 0.2313,
 "match_method": "canonical",
-"preferred_label": "Mirra"
+"preferred_label": "Bons Portos"
 },
 {
-"id": "group:Thessalonica",
-"type": "group",
+"id": "place:Macedonia",
+"type": "place",
 "confidence": 0.2063,
 "match_method": "canonical",
-"preferred_label": "tessalonicenses"
+"preferred_label": "Macedônia"
+},
+{
+"id": "keyterm:Decided",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "Decidido"
 },
 {
 "id": "place:Thessalonica",
@@ -464,18 +471,11 @@
 "preferred_label": "Chipre"
 },
 {
-"id": "place:Macedonia",
-"type": "place",
+"id": "group:Thessalonica",
+"type": "group",
 "confidence": 0.2063,
 "match_method": "canonical",
-"preferred_label": "Macedônia"
-},
-{
-"id": "keyterm:Decided",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "Decidido"
+"preferred_label": "tessalonicenses"
 }
 ]
 }
@@ -530,48 +530,6 @@
 "preferred_label": "navio"
 },
 {
-"id": "place:Crete",
-"type": "place",
-"confidence": 0.2313,
-"match_method": "canonical",
-"preferred_label": "Creta"
-},
-{
-"id": "place:FairHavens",
-"type": "place",
-"confidence": 0.2313,
-"match_method": "canonical",
-"preferred_label": "Bons Portos"
-},
-{
-"id": "place:Adramyttium",
-"type": "place",
-"confidence": 0.2313,
-"match_method": "canonical",
-"preferred_label": "Adramítio"
-},
-{
-"id": "place:Pamphylia",
-"type": "place",
-"confidence": 0.2313,
-"match_method": "canonical",
-"preferred_label": "Panfília"
-},
-{
-"id": "place:Asia",
-"type": "place",
-"confidence": 0.2313,
-"match_method": "canonical",
-"preferred_label": "Ásia"
-},
-{
-"id": "person:Aristarchus",
-"type": "person",
-"confidence": 0.2313,
-"match_method": "canonical",
-"preferred_label": "Aristarco"
-},
-{
 "id": "place:Salmone",
 "type": "place",
 "confidence": 0.2313,
@@ -579,11 +537,11 @@
 "preferred_label": "Salmona"
 },
 {
-"id": "place:Lasea",
+"id": "place:Adramyttium",
 "type": "place",
 "confidence": 0.2313,
 "match_method": "canonical",
-"preferred_label": "Laseia"
+"preferred_label": "Adramítio"
 },
 {
 "id": "place:Cnidus",
@@ -600,6 +558,48 @@
 "preferred_label": "Augusto"
 },
 {
+"id": "place:Alexandria",
+"type": "place",
+"confidence": 0.2313,
+"match_method": "canonical",
+"preferred_label": "Alexandria"
+},
+{
+"id": "place:Crete",
+"type": "place",
+"confidence": 0.2313,
+"match_method": "canonical",
+"preferred_label": "Creta"
+},
+{
+"id": "person:Aristarchus",
+"type": "person",
+"confidence": 0.2313,
+"match_method": "canonical",
+"preferred_label": "Aristarco"
+},
+{
+"id": "place:Pamphylia",
+"type": "place",
+"confidence": 0.2313,
+"match_method": "canonical",
+"preferred_label": "Panfília"
+},
+{
+"id": "place:Myra",
+"type": "place",
+"confidence": 0.2313,
+"match_method": "canonical",
+"preferred_label": "Mirra"
+},
+{
+"id": "place:Sidon",
+"type": "place",
+"confidence": 0.2313,
+"match_method": "canonical",
+"preferred_label": "Sidom"
+},
+{
 "id": "place:Lycia",
 "type": "place",
 "confidence": 0.2313,
@@ -614,32 +614,39 @@
 "preferred_label": "Cilícia"
 },
 {
-"id": "place:Alexandria",
+"id": "place:Lasea",
 "type": "place",
 "confidence": 0.2313,
 "match_method": "canonical",
-"preferred_label": "Alexandria"
+"preferred_label": "Laseia"
 },
 {
-"id": "place:Sidon",
+"id": "place:Asia",
 "type": "place",
 "confidence": 0.2313,
 "match_method": "canonical",
-"preferred_label": "Sidom"
+"preferred_label": "Ásia"
 },
 {
-"id": "place:Myra",
+"id": "place:FairHavens",
 "type": "place",
 "confidence": 0.2313,
 "match_method": "canonical",
-"preferred_label": "Mirra"
+"preferred_label": "Bons Portos"
 },
 {
-"id": "group:Thessalonica",
-"type": "group",
+"id": "place:Macedonia",
+"type": "place",
 "confidence": 0.2063,
 "match_method": "canonical",
-"preferred_label": "tessalonicenses"
+"preferred_label": "Macedônia"
+},
+{
+"id": "keyterm:Decided",
+"type": "keyterm",
+"confidence": 0.2063,
+"match_method": "canonical",
+"preferred_label": "Decidido"
 },
 {
 "id": "place:Thessalonica",
@@ -663,18 +670,11 @@
 "preferred_label": "Chipre"
 },
 {
-"id": "place:Macedonia",
-"type": "place",
+"id": "group:Thessalonica",
+"type": "group",
 "confidence": 0.2063,
 "match_method": "canonical",
-"preferred_label": "Macedônia"
-},
-{
-"id": "keyterm:Decided",
-"type": "keyterm",
-"confidence": 0.2063,
-"match_method": "canonical",
-"preferred_label": "Decidido"
+"preferred_label": "tessalonicenses"
 }
 ]
 }
@@ -721,212 +721,212 @@
 {
 "id": "deity:Lord",
 "type": "deity",
-"confidence": 0.4625,
+"confidence": 0.4516,
 "match_method": "canonical",
 "preferred_label": "SENHOR"
 },
 {
 "id": "person:Moses",
 "type": "person",
-"confidence": 0.4223,
+"confidence": 0.4153,
 "match_method": "canonical",
 "preferred_label": "Moisés"
 },
 {
 "id": "person:Miriam",
 "type": "person",
-"confidence": 0.3938,
+"confidence": 0.3895,
 "match_method": "canonical",
 "preferred_label": "Miriã"
 },
 {
-"id": "keyterm:Fear",
-"type": "keyterm",
-"confidence": 0.3902,
-"match_method": "canonical",
-"preferred_label": "Temor"
-},
-{
-"id": "person:Aaron",
-"type": "person",
-"confidence": 0.3902,
-"match_method": "canonical",
-"preferred_label": "Arão"
-},
-{
 "id": "person:Naaman.3",
 "type": "person",
-"confidence": 0.3902,
+"confidence": 0.3863,
 "match_method": "canonical",
 "preferred_label": "Naamã"
 },
 {
+"id": "person:Aaron",
+"type": "person",
+"confidence": 0.3863,
+"match_method": "canonical",
+"preferred_label": "Arão"
+},
+{
+"id": "keyterm:Fear",
+"type": "keyterm",
+"confidence": 0.3863,
+"match_method": "canonical",
+"preferred_label": "Temor"
+},
+{
 "id": "person:Jehoiada",
 "type": "person",
-"confidence": 0.3393,
+"confidence": 0.3355,
 "match_method": "canonical",
 "preferred_label": "Joiada"
 },
 {
 "id": "person:Benaiah",
 "type": "person",
-"confidence": 0.3357,
+"confidence": 0.3323,
 "match_method": "canonical",
 "preferred_label": "Benaia"
 },
 {
 "id": "keyterm:BringHonorAndGloryOnOneself",
 "type": "keyterm",
-"confidence": 0.3321,
+"confidence": 0.329,
 "match_method": "canonical",
 "preferred_label": "granjear honra e glória para si mesmo"
 },
 {
 "id": "person:Gehazi",
 "type": "person",
-"confidence": 0.3027,
+"confidence": 0.2976,
 "match_method": "canonical",
 "preferred_label": "Geazi"
 },
 {
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.2741,
-"match_method": "canonical",
-"preferred_label": "ser discípulo"
-},
-{
 "id": "keyterm:IntactState",
 "type": "keyterm",
-"confidence": 0.2741,
+"confidence": 0.2718,
 "match_method": "canonical",
 "preferred_label": "paz"
 },
 {
 "id": "person:Jesus.2",
 "type": "person",
-"confidence": 0.2741,
+"confidence": 0.2718,
 "match_method": "canonical",
 "preferred_label": "Jesus"
 },
 {
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.2718,
+"match_method": "canonical",
+"preferred_label": "ser discípulo"
+},
+{
 "id": "realia:Spear",
 "type": "realia",
-"confidence": 0.2721,
+"confidence": 0.269,
 "match_method": "canonical",
 "preferred_label": "lança"
 },
 {
-"id": "place:Kabzeel",
-"type": "place",
-"confidence": 0.2196,
-"match_method": "canonical",
-"preferred_label": "Cabzeel"
-},
-{
-"id": "person:Abishai",
-"type": "person",
-"confidence": 0.2196,
-"match_method": "canonical",
-"preferred_label": "Abisai"
-},
-{
 "id": "keyterm:Resurrection",
 "type": "keyterm",
-"confidence": 0.2196,
+"confidence": 0.2177,
 "match_method": "canonical",
 "preferred_label": "ressurreição"
 },
 {
-"id": "place:Moab",
-"type": "place",
-"confidence": 0.2161,
-"match_method": "canonical",
-"preferred_label": "Moabe"
-},
-{
-"id": "person:David",
+"id": "person:Abishai",
 "type": "person",
-"confidence": 0.2161,
+"confidence": 0.2177,
 "match_method": "canonical",
-"preferred_label": "Davi"
+"preferred_label": "Abisai"
 },
 {
-"id": "place:Egypt",
+"id": "place:Kabzeel",
 "type": "place",
-"confidence": 0.2161,
+"confidence": 0.2177,
 "match_method": "canonical",
-"preferred_label": "Egito"
-},
-{
-"id": "group:Egypt",
-"type": "group",
-"confidence": 0.2161,
-"match_method": "canonical",
-"preferred_label": "egípcios"
-},
-{
-"id": "person:Elisha",
-"type": "person",
-"confidence": 0.2161,
-"match_method": "canonical",
-"preferred_label": "Eliseu"
-},
-{
-"id": "deity:Angel",
-"type": "deity",
-"confidence": 0.2161,
-"match_method": "canonical",
-"preferred_label": "Um Anjo"
+"preferred_label": "Cabzeel"
 },
 {
 "id": "keyterm:InfectiousSkinDisease",
 "type": "keyterm",
-"confidence": 0.2161,
+"confidence": 0.2145,
 "match_method": "canonical",
 "preferred_label": "doença infecciosa da pele"
 },
 {
+"id": "place:Moab",
+"type": "place",
+"confidence": 0.2145,
+"match_method": "canonical",
+"preferred_label": "Moabe"
+},
+{
 "id": "person:Joab",
 "type": "person",
-"confidence": 0.2161,
+"confidence": 0.2145,
 "match_method": "canonical",
 "preferred_label": "Joabe"
 },
 {
+"id": "group:Egypt",
+"type": "group",
+"confidence": 0.2145,
+"match_method": "canonical",
+"preferred_label": "egípcios"
+},
+{
+"id": "deity:Angel",
+"type": "deity",
+"confidence": 0.2145,
+"match_method": "canonical",
+"preferred_label": "Um Anjo"
+},
+{
 "id": "place:Galilee",
 "type": "place",
-"confidence": 0.2161,
+"confidence": 0.2145,
 "match_method": "canonical",
 "preferred_label": "Galileia"
 },
 {
+"id": "person:Elisha",
+"type": "person",
+"confidence": 0.2145,
+"match_method": "canonical",
+"preferred_label": "Eliseu"
+},
+{
+"id": "place:Egypt",
+"type": "place",
+"confidence": 0.2145,
+"match_method": "canonical",
+"preferred_label": "Egito"
+},
+{
+"id": "person:David",
+"type": "person",
+"confidence": 0.2145,
+"match_method": "canonical",
+"preferred_label": "Davi"
+},
+{
 "id": "realia:Money",
 "type": "realia",
-"confidence": 0.2141,
+"confidence": 0.2118,
 "match_method": "canonical",
 "preferred_label": "Dinheiro"
 },
 {
+"id": "group:Cush",
+"type": "group",
+"confidence": 0.1605,
+"match_method": "canonical",
+"preferred_label": "cuxitas"
+},
+{
 "id": "keyterm:Vision",
 "type": "keyterm",
-"confidence": 0.1616,
+"confidence": 0.1605,
 "match_method": "canonical",
 "preferred_label": "visão"
 },
 {
 "id": "place:Paran",
 "type": "place",
-"confidence": 0.1616,
+"confidence": 0.1605,
 "match_method": "canonical",
 "preferred_label": "Parã"
-},
-{
-"id": "deity:Rimmon",
-"type": "deity",
-"confidence": 0.1616,
-"match_method": "canonical",
-"preferred_label": "Rimom"
 }
 ]
 }
@@ -973,212 +973,212 @@
 {
 "id": "deity:Lord",
 "type": "deity",
-"confidence": 0.4625,
+"confidence": 0.4516,
 "match_method": "canonical",
 "preferred_label": "SENHOR"
 },
 {
 "id": "person:Moses",
 "type": "person",
-"confidence": 0.4223,
+"confidence": 0.4153,
 "match_method": "canonical",
 "preferred_label": "Moisés"
 },
 {
 "id": "person:Miriam",
 "type": "person",
-"confidence": 0.3938,
+"confidence": 0.3895,
 "match_method": "canonical",
 "preferred_label": "Miriã"
 },
 {
-"id": "keyterm:Fear",
-"type": "keyterm",
-"confidence": 0.3902,
-"match_method": "canonical",
-"preferred_label": "Temor"
-},
-{
-"id": "person:Aaron",
-"type": "person",
-"confidence": 0.3902,
-"match_method": "canonical",
-"preferred_label": "Arão"
-},
-{
 "id": "person:Naaman.3",
 "type": "person",
-"confidence": 0.3902,
+"confidence": 0.3863,
 "match_method": "canonical",
 "preferred_label": "Naamã"
 },
 {
+"id": "person:Aaron",
+"type": "person",
+"confidence": 0.3863,
+"match_method": "canonical",
+"preferred_label": "Arão"
+},
+{
+"id": "keyterm:Fear",
+"type": "keyterm",
+"confidence": 0.3863,
+"match_method": "canonical",
+"preferred_label": "Temor"
+},
+{
 "id": "person:Jehoiada",
 "type": "person",
-"confidence": 0.3393,
+"confidence": 0.3355,
 "match_method": "canonical",
 "preferred_label": "Joiada"
 },
 {
 "id": "person:Benaiah",
 "type": "person",
-"confidence": 0.3357,
+"confidence": 0.3323,
 "match_method": "canonical",
 "preferred_label": "Benaia"
 },
 {
 "id": "keyterm:BringHonorAndGloryOnOneself",
 "type": "keyterm",
-"confidence": 0.3321,
+"confidence": 0.329,
 "match_method": "canonical",
 "preferred_label": "granjear honra e glória para si mesmo"
 },
 {
 "id": "person:Gehazi",
 "type": "person",
-"confidence": 0.3027,
+"confidence": 0.2976,
 "match_method": "canonical",
 "preferred_label": "Geazi"
 },
 {
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.2741,
-"match_method": "canonical",
-"preferred_label": "ser discípulo"
-},
-{
 "id": "keyterm:IntactState",
 "type": "keyterm",
-"confidence": 0.2741,
+"confidence": 0.2718,
 "match_method": "canonical",
 "preferred_label": "paz"
 },
 {
 "id": "person:Jesus.2",
 "type": "person",
-"confidence": 0.2741,
+"confidence": 0.2718,
 "match_method": "canonical",
 "preferred_label": "Jesus"
 },
 {
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.2718,
+"match_method": "canonical",
+"preferred_label": "ser discípulo"
+},
+{
 "id": "realia:Spear",
 "type": "realia",
-"confidence": 0.2721,
+"confidence": 0.269,
 "match_method": "canonical",
 "preferred_label": "lança"
 },
 {
-"id": "place:Kabzeel",
-"type": "place",
-"confidence": 0.2196,
-"match_method": "canonical",
-"preferred_label": "Cabzeel"
-},
-{
-"id": "person:Abishai",
-"type": "person",
-"confidence": 0.2196,
-"match_method": "canonical",
-"preferred_label": "Abisai"
-},
-{
 "id": "keyterm:Resurrection",
 "type": "keyterm",
-"confidence": 0.2196,
+"confidence": 0.2177,
 "match_method": "canonical",
 "preferred_label": "ressurreição"
 },
 {
-"id": "place:Moab",
-"type": "place",
-"confidence": 0.2161,
-"match_method": "canonical",
-"preferred_label": "Moabe"
-},
-{
-"id": "person:David",
+"id": "person:Abishai",
 "type": "person",
-"confidence": 0.2161,
+"confidence": 0.2177,
 "match_method": "canonical",
-"preferred_label": "Davi"
+"preferred_label": "Abisai"
 },
 {
-"id": "place:Egypt",
+"id": "place:Kabzeel",
 "type": "place",
-"confidence": 0.2161,
+"confidence": 0.2177,
 "match_method": "canonical",
-"preferred_label": "Egito"
-},
-{
-"id": "group:Egypt",
-"type": "group",
-"confidence": 0.2161,
-"match_method": "canonical",
-"preferred_label": "egípcios"
-},
-{
-"id": "person:Elisha",
-"type": "person",
-"confidence": 0.2161,
-"match_method": "canonical",
-"preferred_label": "Eliseu"
-},
-{
-"id": "deity:Angel",
-"type": "deity",
-"confidence": 0.2161,
-"match_method": "canonical",
-"preferred_label": "Um Anjo"
+"preferred_label": "Cabzeel"
 },
 {
 "id": "keyterm:InfectiousSkinDisease",
 "type": "keyterm",
-"confidence": 0.2161,
+"confidence": 0.2145,
 "match_method": "canonical",
 "preferred_label": "doença infecciosa da pele"
 },
 {
+"id": "place:Moab",
+"type": "place",
+"confidence": 0.2145,
+"match_method": "canonical",
+"preferred_label": "Moabe"
+},
+{
 "id": "person:Joab",
 "type": "person",
-"confidence": 0.2161,
+"confidence": 0.2145,
 "match_method": "canonical",
 "preferred_label": "Joabe"
 },
 {
+"id": "group:Egypt",
+"type": "group",
+"confidence": 0.2145,
+"match_method": "canonical",
+"preferred_label": "egípcios"
+},
+{
+"id": "deity:Angel",
+"type": "deity",
+"confidence": 0.2145,
+"match_method": "canonical",
+"preferred_label": "Um Anjo"
+},
+{
 "id": "place:Galilee",
 "type": "place",
-"confidence": 0.2161,
+"confidence": 0.2145,
 "match_method": "canonical",
 "preferred_label": "Galileia"
 },
 {
+"id": "person:Elisha",
+"type": "person",
+"confidence": 0.2145,
+"match_method": "canonical",
+"preferred_label": "Eliseu"
+},
+{
+"id": "place:Egypt",
+"type": "place",
+"confidence": 0.2145,
+"match_method": "canonical",
+"preferred_label": "Egito"
+},
+{
+"id": "person:David",
+"type": "person",
+"confidence": 0.2145,
+"match_method": "canonical",
+"preferred_label": "Davi"
+},
+{
 "id": "realia:Money",
 "type": "realia",
-"confidence": 0.2141,
+"confidence": 0.2118,
 "match_method": "canonical",
 "preferred_label": "Dinheiro"
 },
 {
+"id": "group:Cush",
+"type": "group",
+"confidence": 0.1605,
+"match_method": "canonical",
+"preferred_label": "cuxitas"
+},
+{
 "id": "keyterm:Vision",
 "type": "keyterm",
-"confidence": 0.1616,
+"confidence": 0.1605,
 "match_method": "canonical",
 "preferred_label": "visão"
 },
 {
 "id": "place:Paran",
 "type": "place",
-"confidence": 0.1616,
+"confidence": 0.1605,
 "match_method": "canonical",
 "preferred_label": "Parã"
-},
-{
-"id": "deity:Rimmon",
-"type": "deity",
-"confidence": 0.1616,
-"match_method": "canonical",
-"preferred_label": "Rimom"
 }
 ]
 }
@@ -1209,162 +1209,7 @@
 }
 ],
 "resource": [],
-"acai": [
-{
-"id": "flora:Grain",
-"type": "flora",
-"confidence": 0.36,
-"match_method": "canonical",
-"preferred_label": "cereal"
-},
-{
-"id": "keyterm:Saying",
-"type": "keyterm",
-"confidence": 0.34,
-"match_method": "canonical",
-"preferred_label": "provérbio"
-},
-{
-"id": "keyterm:Parable",
-"type": "keyterm",
-"confidence": 0.34,
-"match_method": "canonical",
-"preferred_label": "parábola"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.34,
-"match_method": "canonical",
-"preferred_label": "SENHOR"
-},
-{
-"id": "place:Assyria",
-"type": "place",
-"confidence": 0.26,
-"match_method": "canonical",
-"preferred_label": "Assíria"
-},
-{
-"id": "keyterm:Kingdom",
-"type": "keyterm",
-"confidence": 0.26,
-"match_method": "canonical",
-"preferred_label": "Reino"
-},
-{
-"id": "flora:Barley",
-"type": "flora",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "cevada"
-},
-{
-"id": "flora:Grass",
-"type": "flora",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "erva"
-},
-{
-"id": "place:Kain",
-"type": "place",
-"confidence": 0.1933,
-"match_method": "canonical",
-"preferred_label": "Caim"
-},
-{
-"id": "place:Amalek",
-"type": "place",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Amaleque"
-},
-{
-"id": "person:Eber",
-"type": "person",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Héber"
-},
-{
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "ser discípulo"
-},
-{
-"id": "keyterm:Heaven",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "céu"
-},
-{
-"id": "keyterm:Woe",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Ai"
-},
-{
-"id": "place:Cyprus",
-"type": "place",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Chipre"
-},
-{
-"id": "person:Balaam",
-"type": "person",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Balaão"
-},
-{
-"id": "person:Balak",
-"type": "person",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Balaque"
-},
-{
-"id": "group:Kenite",
-"type": "group",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "queneus"
-},
-{
-"id": "flora:Mustard",
-"type": "flora",
-"confidence": 0.1333,
-"match_method": "canonical",
-"preferred_label": "mostarda"
-},
-{
-"id": "flora:Wheat",
-"type": "flora",
-"confidence": 0.1333,
-"match_method": "canonical",
-"preferred_label": "trigo"
-},
-{
-"id": "realia:Ship",
-"type": "realia",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "navio"
-},
-{
-"id": "realia:Sickle",
-"type": "realia",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "foice"
-}
-]
+"acai": []
 }
 },
 {
@@ -1393,162 +1238,7 @@
 }
 ],
 "resource": [],
-"acai": [
-{
-"id": "flora:Grain",
-"type": "flora",
-"confidence": 0.36,
-"match_method": "canonical",
-"preferred_label": "cereal"
-},
-{
-"id": "keyterm:Saying",
-"type": "keyterm",
-"confidence": 0.34,
-"match_method": "canonical",
-"preferred_label": "provérbio"
-},
-{
-"id": "keyterm:Parable",
-"type": "keyterm",
-"confidence": 0.34,
-"match_method": "canonical",
-"preferred_label": "parábola"
-},
-{
-"id": "deity:Lord",
-"type": "deity",
-"confidence": 0.34,
-"match_method": "canonical",
-"preferred_label": "SENHOR"
-},
-{
-"id": "place:Assyria",
-"type": "place",
-"confidence": 0.26,
-"match_method": "canonical",
-"preferred_label": "Assíria"
-},
-{
-"id": "keyterm:Kingdom",
-"type": "keyterm",
-"confidence": 0.26,
-"match_method": "canonical",
-"preferred_label": "Reino"
-},
-{
-"id": "flora:Barley",
-"type": "flora",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "cevada"
-},
-{
-"id": "flora:Grass",
-"type": "flora",
-"confidence": 0.2,
-"match_method": "canonical",
-"preferred_label": "erva"
-},
-{
-"id": "place:Kain",
-"type": "place",
-"confidence": 0.1933,
-"match_method": "canonical",
-"preferred_label": "Caim"
-},
-{
-"id": "place:Amalek",
-"type": "place",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Amaleque"
-},
-{
-"id": "person:Eber",
-"type": "person",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Héber"
-},
-{
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "ser discípulo"
-},
-{
-"id": "keyterm:Heaven",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "céu"
-},
-{
-"id": "keyterm:Woe",
-"type": "keyterm",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Ai"
-},
-{
-"id": "place:Cyprus",
-"type": "place",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Chipre"
-},
-{
-"id": "person:Balaam",
-"type": "person",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Balaão"
-},
-{
-"id": "person:Balak",
-"type": "person",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "Balaque"
-},
-{
-"id": "group:Kenite",
-"type": "group",
-"confidence": 0.18,
-"match_method": "canonical",
-"preferred_label": "queneus"
-},
-{
-"id": "flora:Mustard",
-"type": "flora",
-"confidence": 0.1333,
-"match_method": "canonical",
-"preferred_label": "mostarda"
-},
-{
-"id": "flora:Wheat",
-"type": "flora",
-"confidence": 0.1333,
-"match_method": "canonical",
-"preferred_label": "trigo"
-},
-{
-"id": "realia:Ship",
-"type": "realia",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "navio"
-},
-{
-"id": "realia:Sickle",
-"type": "realia",
-"confidence": 0.12,
-"match_method": "canonical",
-"preferred_label": "foice"
-}
-]
+"acai": []
 }
 }
 ]
