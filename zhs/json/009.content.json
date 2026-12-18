@@ -153,20 +153,6 @@
 "preferred_label": "祷告"
 },
 {
-"id": "keyterm:Name",
-"type": "keyterm",
-"confidence": 0.3684,
-"match_method": "canonical",
-"preferred_label": "名字"
-},
-{
-"id": "keyterm:Kingdom",
-"type": "keyterm",
-"confidence": 0.3684,
-"match_method": "canonical",
-"preferred_label": "国度"
-},
-{
 "id": "keyterm:Surely",
 "type": "keyterm",
 "confidence": 0.3684,
@@ -174,11 +160,25 @@
 "preferred_label": "确实！"
 },
 {
+"id": "keyterm:Name",
+"type": "keyterm",
+"confidence": 0.3684,
+"match_method": "canonical",
+"preferred_label": "名字"
+},
+{
 "id": "keyterm:Bless",
 "type": "keyterm",
 "confidence": 0.3684,
 "match_method": "canonical",
 "preferred_label": "赐福（嘉许）"
+},
+{
+"id": "keyterm:Kingdom",
+"type": "keyterm",
+"confidence": 0.3684,
+"match_method": "canonical",
+"preferred_label": "国度"
 },
 {
 "id": "deity:Angel",
@@ -209,11 +209,11 @@
 "preferred_label": "橄榄树"
 },
 {
-"id": "person:Peter",
-"type": "person",
+"id": "keyterm:Command",
+"type": "keyterm",
 "confidence": 0.3122,
 "match_method": "canonical",
-"preferred_label": "彼得"
+"preferred_label": "吩咐（发号施令）"
 },
 {
 "id": "person:Ziba",
@@ -223,18 +223,18 @@
 "preferred_label": "洗巴"
 },
 {
-"id": "keyterm:Command",
-"type": "keyterm",
-"confidence": 0.3122,
-"match_method": "canonical",
-"preferred_label": "吩咐（发号施令）"
-},
-{
 "id": "group:GenericGroup",
 "type": "group",
 "confidence": 0.3122,
 "match_method": "canonical",
 "preferred_label": "一群人"
+},
+{
+"id": "person:Peter",
+"type": "person",
+"confidence": 0.3122,
+"match_method": "canonical",
+"preferred_label": "彼得"
 },
 {
 "id": "place:Bethphage",
@@ -265,13 +265,6 @@
 "preferred_label": "高"
 },
 {
-"id": "person:David",
-"type": "person",
-"confidence": 0.2592,
-"match_method": "canonical",
-"preferred_label": "大卫"
-},
-{
 "id": "keyterm:Glory",
 "type": "keyterm",
 "confidence": 0.2592,
@@ -291,6 +284,13 @@
 "confidence": 0.2592,
 "match_method": "canonical",
 "preferred_label": "象征"
+},
+{
+"id": "person:David",
+"type": "person",
+"confidence": 0.2592,
+"match_method": "canonical",
+"preferred_label": "大卫"
 },
 {
 "id": "flora:Vine",
@@ -390,6 +390,12 @@
 "end_ref_usfm": "NEH 8:18"
 },
 {
+"start_ref": "23041017",
+"start_ref_usfm": "ISA 41:17",
+"end_ref": "23041020",
+"end_ref_usfm": "ISA 41:20"
+},
+{
 "start_ref": "40026036",
 "start_ref_usfm": "MAT 26:36",
 "end_ref": "40026046",
@@ -449,212 +455,212 @@
 {
 "id": "deity:Lord",
 "type": "deity",
-"confidence": 0.4275,
+"confidence": 0.4307,
 "match_method": "canonical",
 "preferred_label": "耶和华"
 },
 {
 "id": "keyterm:Pray",
 "type": "keyterm",
-"confidence": 0.3886,
+"confidence": 0.3878,
 "match_method": "canonical",
 "preferred_label": "祷告"
 },
 {
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.3775,
-"match_method": "canonical",
-"preferred_label": "作门徒"
-},
-{
 "id": "person:Jesus.2",
 "type": "person",
-"confidence": 0.3775,
+"confidence": 0.3769,
 "match_method": "canonical",
 "preferred_label": "耶稣"
 },
 {
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.3769,
+"match_method": "canonical",
+"preferred_label": "作门徒"
+},
+{
 "id": "place:Jerusalem",
 "type": "place",
-"confidence": 0.3708,
+"confidence": 0.3704,
 "match_method": "canonical",
 "preferred_label": "耶路撒冷"
 },
 {
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.3696,
+"match_method": "canonical",
+"preferred_label": "以色列"
+},
+{
 "id": "keyterm:Bless",
 "type": "keyterm",
-"confidence": 0.3675,
+"confidence": 0.3671,
 "match_method": "canonical",
 "preferred_label": "赐福（嘉许）"
 },
 {
 "id": "keyterm:Holy",
 "type": "keyterm",
-"confidence": 0.365,
+"confidence": 0.3671,
 "match_method": "canonical",
 "preferred_label": "圣洁"
 },
 {
 "id": "person:Noah",
 "type": "person",
-"confidence": 0.365,
+"confidence": 0.3647,
 "match_method": "canonical",
 "preferred_label": "挪亚"
 },
 {
 "id": "person:Peter",
 "type": "person",
-"confidence": 0.365,
+"confidence": 0.3647,
 "match_method": "canonical",
 "preferred_label": "彼得"
 },
 {
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.365,
-"match_method": "canonical",
-"preferred_label": "以色列"
-},
-{
 "id": "person:Abimelech.2",
 "type": "person",
-"confidence": 0.3625,
+"confidence": 0.3622,
 "match_method": "canonical",
 "preferred_label": "亚比米勒"
 },
 {
 "id": "person:Hezekiah",
 "type": "person",
-"confidence": 0.3625,
+"confidence": 0.3622,
 "match_method": "canonical",
 "preferred_label": "希西家"
 },
 {
 "id": "keyterm:Body.3",
 "type": "keyterm",
-"confidence": 0.3625,
+"confidence": 0.3622,
 "match_method": "canonical",
 "preferred_label": "身体（肉体）"
 },
 {
 "id": "flora:OliveTree",
 "type": "flora",
-"confidence": 0.3311,
+"confidence": 0.3327,
 "match_method": "canonical",
 "preferred_label": "橄榄树"
 },
 {
 "id": "flora:Vine",
 "type": "flora",
-"confidence": 0.3125,
+"confidence": 0.312,
 "match_method": "canonical",
 "preferred_label": "葡萄树"
 },
 {
 "id": "realia:Ship",
 "type": "realia",
-"confidence": 0.3125,
+"confidence": 0.312,
 "match_method": "canonical",
 "preferred_label": "船"
 },
 {
 "id": "keyterm:Heaven",
 "type": "keyterm",
-"confidence": 0.3111,
+"confidence": 0.3109,
 "match_method": "canonical",
 "preferred_label": "天"
 },
 {
 "id": "person:Rabshakeh",
 "type": "person",
-"confidence": 0.3111,
+"confidence": 0.3109,
 "match_method": "canonical",
 "preferred_label": "拉伯沙基"
 },
 {
 "id": "realia:AnointingOil",
 "type": "realia",
-"confidence": 0.3111,
+"confidence": 0.3107,
 "match_method": "canonical",
 "preferred_label": "膏油"
 },
 {
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.3098,
+"match_method": "canonical",
+"preferred_label": "摩西"
+},
+{
+"id": "keyterm:Smear",
+"type": "keyterm",
+"confidence": 0.3098,
+"match_method": "canonical",
+"preferred_label": "涂抹"
+},
+{
+"id": "keyterm:PutToTheTest",
+"type": "keyterm",
+"confidence": 0.3098,
+"match_method": "canonical",
+"preferred_label": "试探"
+},
+{
+"id": "place:Assyria",
+"type": "place",
+"confidence": 0.3098,
+"match_method": "canonical",
+"preferred_label": "亚述"
+},
+{
 "id": "keyterm:Name",
 "type": "keyterm",
-"confidence": 0.31,
+"confidence": 0.3098,
 "match_method": "canonical",
 "preferred_label": "名字"
 },
 {
 "id": "keyterm:Ability",
 "type": "keyterm",
-"confidence": 0.31,
+"confidence": 0.3098,
 "match_method": "canonical",
 "preferred_label": "技能"
 },
 {
-"id": "keyterm:PutToTheTest",
-"type": "keyterm",
-"confidence": 0.31,
-"match_method": "canonical",
-"preferred_label": "试探"
-},
-{
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.31,
-"match_method": "canonical",
-"preferred_label": "摩西"
-},
-{
-"id": "place:Assyria",
-"type": "place",
-"confidence": 0.31,
-"match_method": "canonical",
-"preferred_label": "亚述"
-},
-{
 "id": "realia:OliveOil",
 "type": "realia",
-"confidence": 0.31,
+"confidence": 0.3096,
 "match_method": "canonical",
 "preferred_label": "橄榄油"
 },
 {
-"id": "keyterm:Smear",
-"type": "keyterm",
-"confidence": 0.31,
-"match_method": "canonical",
-"preferred_label": "涂抹"
-},
-{
 "id": "fauna:Donkey",
 "type": "fauna",
-"confidence": 0.3075,
+"confidence": 0.3071,
 "match_method": "canonical",
 "preferred_label": "驴"
 },
 {
 "id": "fauna:Dove",
 "type": "fauna",
-"confidence": 0.3036,
+"confidence": 0.3033,
 "match_method": "canonical",
 "preferred_label": "鸽子"
 },
 {
 "id": "place:Bethany",
 "type": "place",
-"confidence": 0.2597,
+"confidence": 0.2595,
 "match_method": "canonical",
 "preferred_label": "伯大尼（橄榄山）"
 },
 {
-"id": "person:James",
-"type": "person",
-"confidence": 0.2575,
+"id": "keyterm:Offering",
+"type": "keyterm",
+"confidence": 0.2573,
 "match_method": "canonical",
-"preferred_label": "雅各"
+"preferred_label": "奉献"
 }
 ]
 }
@@ -726,6 +732,12 @@
 "end_ref_usfm": "NEH 8:18"
 },
 {
+"start_ref": "23041017",
+"start_ref_usfm": "ISA 41:17",
+"end_ref": "23041020",
+"end_ref_usfm": "ISA 41:20"
+},
+{
 "start_ref": "40026036",
 "start_ref_usfm": "MAT 26:36",
 "end_ref": "40026046",
@@ -785,212 +797,212 @@
 {
 "id": "deity:Lord",
 "type": "deity",
-"confidence": 0.4275,
+"confidence": 0.4307,
 "match_method": "canonical",
 "preferred_label": "耶和华"
 },
 {
 "id": "keyterm:Pray",
 "type": "keyterm",
-"confidence": 0.3886,
+"confidence": 0.3878,
 "match_method": "canonical",
 "preferred_label": "祷告"
 },
 {
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.3775,
-"match_method": "canonical",
-"preferred_label": "作门徒"
-},
-{
 "id": "person:Jesus.2",
 "type": "person",
-"confidence": 0.3775,
+"confidence": 0.3769,
 "match_method": "canonical",
 "preferred_label": "耶稣"
 },
 {
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.3769,
+"match_method": "canonical",
+"preferred_label": "作门徒"
+},
+{
 "id": "place:Jerusalem",
 "type": "place",
-"confidence": 0.3708,
+"confidence": 0.3704,
 "match_method": "canonical",
 "preferred_label": "耶路撒冷"
 },
 {
+"id": "person:Israel",
+"type": "person",
+"confidence": 0.3696,
+"match_method": "canonical",
+"preferred_label": "以色列"
+},
+{
 "id": "keyterm:Bless",
 "type": "keyterm",
-"confidence": 0.3675,
+"confidence": 0.3671,
 "match_method": "canonical",
 "preferred_label": "赐福（嘉许）"
 },
 {
 "id": "keyterm:Holy",
 "type": "keyterm",
-"confidence": 0.365,
+"confidence": 0.3671,
 "match_method": "canonical",
 "preferred_label": "圣洁"
 },
 {
 "id": "person:Noah",
 "type": "person",
-"confidence": 0.365,
+"confidence": 0.3647,
 "match_method": "canonical",
 "preferred_label": "挪亚"
 },
 {
 "id": "person:Peter",
 "type": "person",
-"confidence": 0.365,
+"confidence": 0.3647,
 "match_method": "canonical",
 "preferred_label": "彼得"
 },
 {
-"id": "person:Israel",
-"type": "person",
-"confidence": 0.365,
-"match_method": "canonical",
-"preferred_label": "以色列"
-},
-{
 "id": "person:Abimelech.2",
 "type": "person",
-"confidence": 0.3625,
+"confidence": 0.3622,
 "match_method": "canonical",
 "preferred_label": "亚比米勒"
 },
 {
 "id": "person:Hezekiah",
 "type": "person",
-"confidence": 0.3625,
+"confidence": 0.3622,
 "match_method": "canonical",
 "preferred_label": "希西家"
 },
 {
 "id": "keyterm:Body.3",
 "type": "keyterm",
-"confidence": 0.3625,
+"confidence": 0.3622,
 "match_method": "canonical",
 "preferred_label": "身体（肉体）"
 },
 {
 "id": "flora:OliveTree",
 "type": "flora",
-"confidence": 0.3311,
+"confidence": 0.3327,
 "match_method": "canonical",
 "preferred_label": "橄榄树"
 },
 {
 "id": "flora:Vine",
 "type": "flora",
-"confidence": 0.3125,
+"confidence": 0.312,
 "match_method": "canonical",
 "preferred_label": "葡萄树"
 },
 {
 "id": "realia:Ship",
 "type": "realia",
-"confidence": 0.3125,
+"confidence": 0.312,
 "match_method": "canonical",
 "preferred_label": "船"
 },
 {
 "id": "keyterm:Heaven",
 "type": "keyterm",
-"confidence": 0.3111,
+"confidence": 0.3109,
 "match_method": "canonical",
 "preferred_label": "天"
 },
 {
 "id": "person:Rabshakeh",
 "type": "person",
-"confidence": 0.3111,
+"confidence": 0.3109,
 "match_method": "canonical",
 "preferred_label": "拉伯沙基"
 },
 {
 "id": "realia:AnointingOil",
 "type": "realia",
-"confidence": 0.3111,
+"confidence": 0.3107,
 "match_method": "canonical",
 "preferred_label": "膏油"
 },
 {
+"id": "person:Moses",
+"type": "person",
+"confidence": 0.3098,
+"match_method": "canonical",
+"preferred_label": "摩西"
+},
+{
+"id": "keyterm:Smear",
+"type": "keyterm",
+"confidence": 0.3098,
+"match_method": "canonical",
+"preferred_label": "涂抹"
+},
+{
+"id": "keyterm:PutToTheTest",
+"type": "keyterm",
+"confidence": 0.3098,
+"match_method": "canonical",
+"preferred_label": "试探"
+},
+{
+"id": "place:Assyria",
+"type": "place",
+"confidence": 0.3098,
+"match_method": "canonical",
+"preferred_label": "亚述"
+},
+{
 "id": "keyterm:Name",
 "type": "keyterm",
-"confidence": 0.31,
+"confidence": 0.3098,
 "match_method": "canonical",
 "preferred_label": "名字"
 },
 {
 "id": "keyterm:Ability",
 "type": "keyterm",
-"confidence": 0.31,
+"confidence": 0.3098,
 "match_method": "canonical",
 "preferred_label": "技能"
 },
 {
-"id": "keyterm:PutToTheTest",
-"type": "keyterm",
-"confidence": 0.31,
-"match_method": "canonical",
-"preferred_label": "试探"
-},
-{
-"id": "person:Moses",
-"type": "person",
-"confidence": 0.31,
-"match_method": "canonical",
-"preferred_label": "摩西"
-},
-{
-"id": "place:Assyria",
-"type": "place",
-"confidence": 0.31,
-"match_method": "canonical",
-"preferred_label": "亚述"
-},
-{
 "id": "realia:OliveOil",
 "type": "realia",
-"confidence": 0.31,
+"confidence": 0.3096,
 "match_method": "canonical",
 "preferred_label": "橄榄油"
 },
 {
-"id": "keyterm:Smear",
-"type": "keyterm",
-"confidence": 0.31,
-"match_method": "canonical",
-"preferred_label": "涂抹"
-},
-{
 "id": "fauna:Donkey",
 "type": "fauna",
-"confidence": 0.3075,
+"confidence": 0.3071,
 "match_method": "canonical",
 "preferred_label": "驴"
 },
 {
 "id": "fauna:Dove",
 "type": "fauna",
-"confidence": 0.3036,
+"confidence": 0.3033,
 "match_method": "canonical",
 "preferred_label": "鸽子"
 },
 {
 "id": "place:Bethany",
 "type": "place",
-"confidence": 0.2597,
+"confidence": 0.2595,
 "match_method": "canonical",
 "preferred_label": "伯大尼（橄榄山）"
 },
 {
-"id": "person:James",
-"type": "person",
-"confidence": 0.2575,
+"id": "keyterm:Offering",
+"type": "keyterm",
+"confidence": 0.2573,
 "match_method": "canonical",
-"preferred_label": "雅各"
+"preferred_label": "奉献"
 }
 ]
 }
@@ -1065,13 +1077,6 @@
 "preferred_label": "伯大尼（橄榄山）"
 },
 {
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.2474,
-"match_method": "canonical",
-"preferred_label": "作门徒"
-},
-{
 "id": "keyterm:Name",
 "type": "keyterm",
 "confidence": 0.2474,
@@ -1079,18 +1084,25 @@
 "preferred_label": "名字"
 },
 {
-"id": "group:GenericGroup",
-"type": "group",
-"confidence": 0.2474,
-"match_method": "canonical",
-"preferred_label": "一群人"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.2474,
 "match_method": "canonical",
 "preferred_label": "耶和华"
+},
+{
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.2474,
+"match_method": "canonical",
+"preferred_label": "作门徒"
+},
+{
+"id": "group:GenericGroup",
+"type": "group",
+"confidence": 0.2474,
+"match_method": "canonical",
+"preferred_label": "一群人"
 },
 {
 "id": "realia:Cloak",
@@ -1107,18 +1119,25 @@
 "preferred_label": "伯法其"
 },
 {
+"id": "keyterm:Resurrection",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "复活（事件）"
+},
+{
+"id": "keyterm:Height",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "高"
+},
+{
 "id": "keyterm:Example",
 "type": "keyterm",
 "confidence": 0.1737,
 "match_method": "canonical",
 "preferred_label": "象征"
-},
-{
-"id": "person:David",
-"type": "person",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "大卫"
 },
 {
 "id": "keyterm:Glory",
@@ -1135,18 +1154,18 @@
 "preferred_label": "以色列"
 },
 {
+"id": "keyterm:Kingdom",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "国度"
+},
+{
 "id": "keyterm:Fear",
 "type": "keyterm",
 "confidence": 0.1737,
 "match_method": "canonical",
 "preferred_label": "惧怕/敬畏"
-},
-{
-"id": "keyterm:BearWitness",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "作见证"
 },
 {
 "id": "person:Lazarus.2",
@@ -1156,20 +1175,6 @@
 "preferred_label": "拉撒路"
 },
 {
-"id": "keyterm:Height",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "高"
-},
-{
-"id": "group:Pharisee",
-"type": "group",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "法利赛人"
-},
-{
 "id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.1737,
@@ -1177,25 +1182,32 @@
 "preferred_label": "技能"
 },
 {
-"id": "keyterm:Kingdom",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "国度"
-},
-{
-"id": "keyterm:Resurrection",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "复活（事件）"
-},
-{
 "id": "group:ReligiousOfficials",
 "type": "group",
 "confidence": 0.1737,
 "match_method": "canonical",
 "preferred_label": "宗教官员"
+},
+{
+"id": "keyterm:BearWitness",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "作见证"
+},
+{
+"id": "person:David",
+"type": "person",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "大卫"
+},
+{
+"id": "group:Pharisee",
+"type": "group",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "法利赛人"
 },
 {
 "id": "flora:Rush",
@@ -1212,18 +1224,18 @@
 "preferred_label": "棕树"
 },
 {
-"id": "realia:Grave",
-"type": "realia",
-"confidence": 0.1137,
-"match_method": "canonical",
-"preferred_label": "坟墓"
-},
-{
 "id": "flora:OliveTree",
 "type": "flora",
 "confidence": 0.1137,
 "match_method": "canonical",
 "preferred_label": "橄榄树"
+},
+{
+"id": "realia:Grave",
+"type": "realia",
+"confidence": 0.1137,
+"match_method": "canonical",
+"preferred_label": "坟墓"
 },
 {
 "id": "realia:Temple",
@@ -1305,13 +1317,6 @@
 "preferred_label": "伯大尼（橄榄山）"
 },
 {
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.2474,
-"match_method": "canonical",
-"preferred_label": "作门徒"
-},
-{
 "id": "keyterm:Name",
 "type": "keyterm",
 "confidence": 0.2474,
@@ -1319,18 +1324,25 @@
 "preferred_label": "名字"
 },
 {
-"id": "group:GenericGroup",
-"type": "group",
-"confidence": 0.2474,
-"match_method": "canonical",
-"preferred_label": "一群人"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.2474,
 "match_method": "canonical",
 "preferred_label": "耶和华"
+},
+{
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.2474,
+"match_method": "canonical",
+"preferred_label": "作门徒"
+},
+{
+"id": "group:GenericGroup",
+"type": "group",
+"confidence": 0.2474,
+"match_method": "canonical",
+"preferred_label": "一群人"
 },
 {
 "id": "realia:Cloak",
@@ -1347,18 +1359,25 @@
 "preferred_label": "伯法其"
 },
 {
+"id": "keyterm:Resurrection",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "复活（事件）"
+},
+{
+"id": "keyterm:Height",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "高"
+},
+{
 "id": "keyterm:Example",
 "type": "keyterm",
 "confidence": 0.1737,
 "match_method": "canonical",
 "preferred_label": "象征"
-},
-{
-"id": "person:David",
-"type": "person",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "大卫"
 },
 {
 "id": "keyterm:Glory",
@@ -1375,18 +1394,18 @@
 "preferred_label": "以色列"
 },
 {
+"id": "keyterm:Kingdom",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "国度"
+},
+{
 "id": "keyterm:Fear",
 "type": "keyterm",
 "confidence": 0.1737,
 "match_method": "canonical",
 "preferred_label": "惧怕/敬畏"
-},
-{
-"id": "keyterm:BearWitness",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "作见证"
 },
 {
 "id": "person:Lazarus.2",
@@ -1396,20 +1415,6 @@
 "preferred_label": "拉撒路"
 },
 {
-"id": "keyterm:Height",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "高"
-},
-{
-"id": "group:Pharisee",
-"type": "group",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "法利赛人"
-},
-{
 "id": "keyterm:Ability",
 "type": "keyterm",
 "confidence": 0.1737,
@@ -1417,25 +1422,32 @@
 "preferred_label": "技能"
 },
 {
-"id": "keyterm:Kingdom",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "国度"
-},
-{
-"id": "keyterm:Resurrection",
-"type": "keyterm",
-"confidence": 0.1737,
-"match_method": "canonical",
-"preferred_label": "复活（事件）"
-},
-{
 "id": "group:ReligiousOfficials",
 "type": "group",
 "confidence": 0.1737,
 "match_method": "canonical",
 "preferred_label": "宗教官员"
+},
+{
+"id": "keyterm:BearWitness",
+"type": "keyterm",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "作见证"
+},
+{
+"id": "person:David",
+"type": "person",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "大卫"
+},
+{
+"id": "group:Pharisee",
+"type": "group",
+"confidence": 0.1737,
+"match_method": "canonical",
+"preferred_label": "法利赛人"
 },
 {
 "id": "flora:Rush",
@@ -1452,18 +1464,18 @@
 "preferred_label": "棕树"
 },
 {
-"id": "realia:Grave",
-"type": "realia",
-"confidence": 0.1137,
-"match_method": "canonical",
-"preferred_label": "坟墓"
-},
-{
 "id": "flora:OliveTree",
 "type": "flora",
 "confidence": 0.1137,
 "match_method": "canonical",
 "preferred_label": "橄榄树"
+},
+{
+"id": "realia:Grave",
+"type": "realia",
+"confidence": 0.1137,
+"match_method": "canonical",
+"preferred_label": "坟墓"
 },
 {
 "id": "realia:Temple",
