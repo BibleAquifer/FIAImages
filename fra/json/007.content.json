@@ -94,18 +94,18 @@
 "preferred_label": "ivraie"
 },
 {
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.3419,
-"match_method": "canonical",
-"preferred_label": "être un disciple"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.3419,
 "match_method": "canonical",
 "preferred_label": "Éternel"
+},
+{
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.3419,
+"match_method": "canonical",
+"preferred_label": "être un disciple"
 },
 {
 "id": "flora:Wheat",
@@ -122,13 +122,6 @@
 "preferred_label": "herbe"
 },
 {
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.2814,
-"match_method": "canonical",
-"preferred_label": "croire"
-},
-{
 "id": "keyterm:Serve",
 "type": "keyterm",
 "confidence": 0.2814,
@@ -136,11 +129,18 @@
 "preferred_label": "servir"
 },
 {
-"id": "group:GenericDisciples",
-"type": "group",
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.2814,
+"match_method": "canonical",
+"preferred_label": "croire"
+},
+{
+"id": "keyterm:Command",
+"type": "keyterm",
 "confidence": 0.2209,
 "match_method": "canonical",
-"preferred_label": "groupe de disciples"
+"preferred_label": "ordonner"
 },
 {
 "id": "keyterm:Forgive",
@@ -157,11 +157,11 @@
 "preferred_label": "se repentir"
 },
 {
-"id": "keyterm:Command",
-"type": "keyterm",
+"id": "group:GenericDisciples",
+"type": "group",
 "confidence": 0.2209,
 "match_method": "canonical",
-"preferred_label": "ordonner"
+"preferred_label": "groupe de disciples"
 },
 {
 "id": "keyterm:Sin",
@@ -178,18 +178,18 @@
 "preferred_label": "saton"
 },
 {
-"id": "keyterm:Ought",
-"type": "keyterm",
-"confidence": 0.1651,
-"match_method": "canonical",
-"preferred_label": "être obligé"
-},
-{
 "id": "keyterm:StumblingBlock",
 "type": "keyterm",
 "confidence": 0.1651,
 "match_method": "canonical",
 "preferred_label": "pierre d'achoppement"
+},
+{
+"id": "keyterm:Ought",
+"type": "keyterm",
+"confidence": 0.1651,
+"match_method": "canonical",
+"preferred_label": "être obligé"
 },
 {
 "id": "keyterm:CauseToStumble",
@@ -206,34 +206,6 @@
 "preferred_label": "orge"
 },
 {
-"id": "keyterm:Mercy",
-"type": "keyterm",
-"confidence": 0.1605,
-"match_method": "canonical",
-"preferred_label": "pitié"
-},
-{
-"id": "keyterm:Disaster",
-"type": "keyterm",
-"confidence": 0.1605,
-"match_method": "canonical",
-"preferred_label": "malheur"
-},
-{
-"id": "keyterm:Happen",
-"type": "keyterm",
-"confidence": 0.1605,
-"match_method": "canonical",
-"preferred_label": "faire arriver"
-},
-{
-"id": "keyterm:Favor",
-"type": "keyterm",
-"confidence": 0.1605,
-"match_method": "canonical",
-"preferred_label": "faveur"
-},
-{
 "id": "deity:Demons",
 "type": "deity",
 "confidence": 0.1605,
@@ -248,11 +220,39 @@
 "preferred_label": "certainement !"
 },
 {
+"id": "keyterm:Favor",
+"type": "keyterm",
+"confidence": 0.1605,
+"match_method": "canonical",
+"preferred_label": "faveur"
+},
+{
+"id": "keyterm:Mercy",
+"type": "keyterm",
+"confidence": 0.1605,
+"match_method": "canonical",
+"preferred_label": "pitié"
+},
+{
+"id": "keyterm:Disaster",
+"type": "keyterm",
+"confidence": 0.1605,
+"match_method": "canonical",
+"preferred_label": "malheur"
+},
+{
 "id": "keyterm:Unfaithful",
 "type": "keyterm",
 "confidence": 0.1605,
 "match_method": "canonical",
 "preferred_label": "être infidèle"
+},
+{
+"id": "keyterm:Happen",
+"type": "keyterm",
+"confidence": 0.1605,
+"match_method": "canonical",
+"preferred_label": "faire arriver"
 },
 {
 "id": "flora:Mulberry",
@@ -269,25 +269,11 @@
 "preferred_label": "grenier"
 },
 {
-"id": "realia:Sickle",
-"type": "realia",
-"confidence": 0.1005,
-"match_method": "canonical",
-"preferred_label": "faucille"
-},
-{
-"id": "fauna:Goat",
+"id": "fauna:Flock",
 "type": "fauna",
 "confidence": 0.1005,
 "match_method": "canonical",
-"preferred_label": "chèvre"
-},
-{
-"id": "fauna:Lamb",
-"type": "fauna",
-"confidence": 0.1005,
-"match_method": "canonical",
-"preferred_label": "agneau"
+"preferred_label": "troupeau"
 },
 {
 "id": "realia:Hand-mill",
@@ -297,11 +283,25 @@
 "preferred_label": "moulin à bras"
 },
 {
-"id": "fauna:Flock",
+"id": "realia:Sickle",
+"type": "realia",
+"confidence": 0.1005,
+"match_method": "canonical",
+"preferred_label": "faucille"
+},
+{
+"id": "fauna:Lamb",
 "type": "fauna",
 "confidence": 0.1005,
 "match_method": "canonical",
-"preferred_label": "troupeau"
+"preferred_label": "agneau"
+},
+{
+"id": "fauna:Goat",
+"type": "fauna",
+"confidence": 0.1005,
+"match_method": "canonical",
+"preferred_label": "chèvre"
 }
 ]
 }
@@ -401,18 +401,18 @@
 "preferred_label": "ivraie"
 },
 {
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.3419,
-"match_method": "canonical",
-"preferred_label": "être un disciple"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.3419,
 "match_method": "canonical",
 "preferred_label": "Éternel"
+},
+{
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.3419,
+"match_method": "canonical",
+"preferred_label": "être un disciple"
 },
 {
 "id": "flora:Wheat",
@@ -429,13 +429,6 @@
 "preferred_label": "herbe"
 },
 {
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.2814,
-"match_method": "canonical",
-"preferred_label": "croire"
-},
-{
 "id": "keyterm:Serve",
 "type": "keyterm",
 "confidence": 0.2814,
@@ -443,11 +436,18 @@
 "preferred_label": "servir"
 },
 {
-"id": "group:GenericDisciples",
-"type": "group",
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.2814,
+"match_method": "canonical",
+"preferred_label": "croire"
+},
+{
+"id": "keyterm:Command",
+"type": "keyterm",
 "confidence": 0.2209,
 "match_method": "canonical",
-"preferred_label": "groupe de disciples"
+"preferred_label": "ordonner"
 },
 {
 "id": "keyterm:Forgive",
@@ -464,11 +464,11 @@
 "preferred_label": "se repentir"
 },
 {
-"id": "keyterm:Command",
-"type": "keyterm",
+"id": "group:GenericDisciples",
+"type": "group",
 "confidence": 0.2209,
 "match_method": "canonical",
-"preferred_label": "ordonner"
+"preferred_label": "groupe de disciples"
 },
 {
 "id": "keyterm:Sin",
@@ -485,18 +485,18 @@
 "preferred_label": "saton"
 },
 {
-"id": "keyterm:Ought",
-"type": "keyterm",
-"confidence": 0.1651,
-"match_method": "canonical",
-"preferred_label": "être obligé"
-},
-{
 "id": "keyterm:StumblingBlock",
 "type": "keyterm",
 "confidence": 0.1651,
 "match_method": "canonical",
 "preferred_label": "pierre d'achoppement"
+},
+{
+"id": "keyterm:Ought",
+"type": "keyterm",
+"confidence": 0.1651,
+"match_method": "canonical",
+"preferred_label": "être obligé"
 },
 {
 "id": "keyterm:CauseToStumble",
@@ -513,34 +513,6 @@
 "preferred_label": "orge"
 },
 {
-"id": "keyterm:Mercy",
-"type": "keyterm",
-"confidence": 0.1605,
-"match_method": "canonical",
-"preferred_label": "pitié"
-},
-{
-"id": "keyterm:Disaster",
-"type": "keyterm",
-"confidence": 0.1605,
-"match_method": "canonical",
-"preferred_label": "malheur"
-},
-{
-"id": "keyterm:Happen",
-"type": "keyterm",
-"confidence": 0.1605,
-"match_method": "canonical",
-"preferred_label": "faire arriver"
-},
-{
-"id": "keyterm:Favor",
-"type": "keyterm",
-"confidence": 0.1605,
-"match_method": "canonical",
-"preferred_label": "faveur"
-},
-{
 "id": "deity:Demons",
 "type": "deity",
 "confidence": 0.1605,
@@ -555,11 +527,39 @@
 "preferred_label": "certainement !"
 },
 {
+"id": "keyterm:Favor",
+"type": "keyterm",
+"confidence": 0.1605,
+"match_method": "canonical",
+"preferred_label": "faveur"
+},
+{
+"id": "keyterm:Mercy",
+"type": "keyterm",
+"confidence": 0.1605,
+"match_method": "canonical",
+"preferred_label": "pitié"
+},
+{
+"id": "keyterm:Disaster",
+"type": "keyterm",
+"confidence": 0.1605,
+"match_method": "canonical",
+"preferred_label": "malheur"
+},
+{
 "id": "keyterm:Unfaithful",
 "type": "keyterm",
 "confidence": 0.1605,
 "match_method": "canonical",
 "preferred_label": "être infidèle"
+},
+{
+"id": "keyterm:Happen",
+"type": "keyterm",
+"confidence": 0.1605,
+"match_method": "canonical",
+"preferred_label": "faire arriver"
 },
 {
 "id": "flora:Mulberry",
@@ -576,25 +576,11 @@
 "preferred_label": "grenier"
 },
 {
-"id": "realia:Sickle",
-"type": "realia",
-"confidence": 0.1005,
-"match_method": "canonical",
-"preferred_label": "faucille"
-},
-{
-"id": "fauna:Goat",
+"id": "fauna:Flock",
 "type": "fauna",
 "confidence": 0.1005,
 "match_method": "canonical",
-"preferred_label": "chèvre"
-},
-{
-"id": "fauna:Lamb",
-"type": "fauna",
-"confidence": 0.1005,
-"match_method": "canonical",
-"preferred_label": "agneau"
+"preferred_label": "troupeau"
 },
 {
 "id": "realia:Hand-mill",
@@ -604,11 +590,25 @@
 "preferred_label": "moulin à bras"
 },
 {
-"id": "fauna:Flock",
+"id": "realia:Sickle",
+"type": "realia",
+"confidence": 0.1005,
+"match_method": "canonical",
+"preferred_label": "faucille"
+},
+{
+"id": "fauna:Lamb",
 "type": "fauna",
 "confidence": 0.1005,
 "match_method": "canonical",
-"preferred_label": "troupeau"
+"preferred_label": "agneau"
+},
+{
+"id": "fauna:Goat",
+"type": "fauna",
+"confidence": 0.1005,
+"match_method": "canonical",
+"preferred_label": "chèvre"
 }
 ]
 }
@@ -708,18 +708,18 @@
 "preferred_label": "ivraie"
 },
 {
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.3419,
-"match_method": "canonical",
-"preferred_label": "être un disciple"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.3419,
 "match_method": "canonical",
 "preferred_label": "Éternel"
+},
+{
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.3419,
+"match_method": "canonical",
+"preferred_label": "être un disciple"
 },
 {
 "id": "flora:Wheat",
@@ -736,13 +736,6 @@
 "preferred_label": "herbe"
 },
 {
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.2814,
-"match_method": "canonical",
-"preferred_label": "croire"
-},
-{
 "id": "keyterm:Serve",
 "type": "keyterm",
 "confidence": 0.2814,
@@ -750,11 +743,18 @@
 "preferred_label": "servir"
 },
 {
-"id": "group:GenericDisciples",
-"type": "group",
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.2814,
+"match_method": "canonical",
+"preferred_label": "croire"
+},
+{
+"id": "keyterm:Command",
+"type": "keyterm",
 "confidence": 0.2209,
 "match_method": "canonical",
-"preferred_label": "groupe de disciples"
+"preferred_label": "ordonner"
 },
 {
 "id": "keyterm:Forgive",
@@ -771,11 +771,11 @@
 "preferred_label": "se repentir"
 },
 {
-"id": "keyterm:Command",
-"type": "keyterm",
+"id": "group:GenericDisciples",
+"type": "group",
 "confidence": 0.2209,
 "match_method": "canonical",
-"preferred_label": "ordonner"
+"preferred_label": "groupe de disciples"
 },
 {
 "id": "keyterm:Sin",
@@ -792,18 +792,18 @@
 "preferred_label": "saton"
 },
 {
-"id": "keyterm:Ought",
-"type": "keyterm",
-"confidence": 0.1651,
-"match_method": "canonical",
-"preferred_label": "être obligé"
-},
-{
 "id": "keyterm:StumblingBlock",
 "type": "keyterm",
 "confidence": 0.1651,
 "match_method": "canonical",
 "preferred_label": "pierre d'achoppement"
+},
+{
+"id": "keyterm:Ought",
+"type": "keyterm",
+"confidence": 0.1651,
+"match_method": "canonical",
+"preferred_label": "être obligé"
 },
 {
 "id": "keyterm:CauseToStumble",
@@ -820,34 +820,6 @@
 "preferred_label": "orge"
 },
 {
-"id": "keyterm:Mercy",
-"type": "keyterm",
-"confidence": 0.1605,
-"match_method": "canonical",
-"preferred_label": "pitié"
-},
-{
-"id": "keyterm:Disaster",
-"type": "keyterm",
-"confidence": 0.1605,
-"match_method": "canonical",
-"preferred_label": "malheur"
-},
-{
-"id": "keyterm:Happen",
-"type": "keyterm",
-"confidence": 0.1605,
-"match_method": "canonical",
-"preferred_label": "faire arriver"
-},
-{
-"id": "keyterm:Favor",
-"type": "keyterm",
-"confidence": 0.1605,
-"match_method": "canonical",
-"preferred_label": "faveur"
-},
-{
 "id": "deity:Demons",
 "type": "deity",
 "confidence": 0.1605,
@@ -862,11 +834,39 @@
 "preferred_label": "certainement !"
 },
 {
+"id": "keyterm:Favor",
+"type": "keyterm",
+"confidence": 0.1605,
+"match_method": "canonical",
+"preferred_label": "faveur"
+},
+{
+"id": "keyterm:Mercy",
+"type": "keyterm",
+"confidence": 0.1605,
+"match_method": "canonical",
+"preferred_label": "pitié"
+},
+{
+"id": "keyterm:Disaster",
+"type": "keyterm",
+"confidence": 0.1605,
+"match_method": "canonical",
+"preferred_label": "malheur"
+},
+{
 "id": "keyterm:Unfaithful",
 "type": "keyterm",
 "confidence": 0.1605,
 "match_method": "canonical",
 "preferred_label": "être infidèle"
+},
+{
+"id": "keyterm:Happen",
+"type": "keyterm",
+"confidence": 0.1605,
+"match_method": "canonical",
+"preferred_label": "faire arriver"
 },
 {
 "id": "flora:Mulberry",
@@ -883,25 +883,11 @@
 "preferred_label": "grenier"
 },
 {
-"id": "realia:Sickle",
-"type": "realia",
-"confidence": 0.1005,
-"match_method": "canonical",
-"preferred_label": "faucille"
-},
-{
-"id": "fauna:Goat",
+"id": "fauna:Flock",
 "type": "fauna",
 "confidence": 0.1005,
 "match_method": "canonical",
-"preferred_label": "chèvre"
-},
-{
-"id": "fauna:Lamb",
-"type": "fauna",
-"confidence": 0.1005,
-"match_method": "canonical",
-"preferred_label": "agneau"
+"preferred_label": "troupeau"
 },
 {
 "id": "realia:Hand-mill",
@@ -911,11 +897,25 @@
 "preferred_label": "moulin à bras"
 },
 {
-"id": "fauna:Flock",
+"id": "realia:Sickle",
+"type": "realia",
+"confidence": 0.1005,
+"match_method": "canonical",
+"preferred_label": "faucille"
+},
+{
+"id": "fauna:Lamb",
 "type": "fauna",
 "confidence": 0.1005,
 "match_method": "canonical",
-"preferred_label": "troupeau"
+"preferred_label": "agneau"
+},
+{
+"id": "fauna:Goat",
+"type": "fauna",
+"confidence": 0.1005,
+"match_method": "canonical",
+"preferred_label": "chèvre"
 }
 ]
 }
@@ -1015,18 +1015,18 @@
 "preferred_label": "ivraie"
 },
 {
-"id": "keyterm:Disciple",
-"type": "keyterm",
-"confidence": 0.3419,
-"match_method": "canonical",
-"preferred_label": "être un disciple"
-},
-{
 "id": "deity:Lord",
 "type": "deity",
 "confidence": 0.3419,
 "match_method": "canonical",
 "preferred_label": "Éternel"
+},
+{
+"id": "keyterm:Disciple",
+"type": "keyterm",
+"confidence": 0.3419,
+"match_method": "canonical",
+"preferred_label": "être un disciple"
 },
 {
 "id": "flora:Wheat",
@@ -1043,13 +1043,6 @@
 "preferred_label": "herbe"
 },
 {
-"id": "keyterm:Believe",
-"type": "keyterm",
-"confidence": 0.2814,
-"match_method": "canonical",
-"preferred_label": "croire"
-},
-{
 "id": "keyterm:Serve",
 "type": "keyterm",
 "confidence": 0.2814,
@@ -1057,11 +1050,18 @@
 "preferred_label": "servir"
 },
 {
-"id": "group:GenericDisciples",
-"type": "group",
+"id": "keyterm:Believe",
+"type": "keyterm",
+"confidence": 0.2814,
+"match_method": "canonical",
+"preferred_label": "croire"
+},
+{
+"id": "keyterm:Command",
+"type": "keyterm",
 "confidence": 0.2209,
 "match_method": "canonical",
-"preferred_label": "groupe de disciples"
+"preferred_label": "ordonner"
 },
 {
 "id": "keyterm:Forgive",
@@ -1078,11 +1078,11 @@
 "preferred_label": "se repentir"
 },
 {
-"id": "keyterm:Command",
-"type": "keyterm",
+"id": "group:GenericDisciples",
+"type": "group",
 "confidence": 0.2209,
 "match_method": "canonical",
-"preferred_label": "ordonner"
+"preferred_label": "groupe de disciples"
 },
 {
 "id": "keyterm:Sin",
@@ -1099,18 +1099,18 @@
 "preferred_label": "saton"
 },
 {
-"id": "keyterm:Ought",
-"type": "keyterm",
-"confidence": 0.1651,
-"match_method": "canonical",
-"preferred_label": "être obligé"
-},
-{
 "id": "keyterm:StumblingBlock",
 "type": "keyterm",
 "confidence": 0.1651,
 "match_method": "canonical",
 "preferred_label": "pierre d'achoppement"
+},
+{
+"id": "keyterm:Ought",
+"type": "keyterm",
+"confidence": 0.1651,
+"match_method": "canonical",
+"preferred_label": "être obligé"
 },
 {
 "id": "keyterm:CauseToStumble",
@@ -1127,34 +1127,6 @@
 "preferred_label": "orge"
 },
 {
-"id": "keyterm:Mercy",
-"type": "keyterm",
-"confidence": 0.1605,
-"match_method": "canonical",
-"preferred_label": "pitié"
-},
-{
-"id": "keyterm:Disaster",
-"type": "keyterm",
-"confidence": 0.1605,
-"match_method": "canonical",
-"preferred_label": "malheur"
-},
-{
-"id": "keyterm:Happen",
-"type": "keyterm",
-"confidence": 0.1605,
-"match_method": "canonical",
-"preferred_label": "faire arriver"
-},
-{
-"id": "keyterm:Favor",
-"type": "keyterm",
-"confidence": 0.1605,
-"match_method": "canonical",
-"preferred_label": "faveur"
-},
-{
 "id": "deity:Demons",
 "type": "deity",
 "confidence": 0.1605,
@@ -1169,11 +1141,39 @@
 "preferred_label": "certainement !"
 },
 {
+"id": "keyterm:Favor",
+"type": "keyterm",
+"confidence": 0.1605,
+"match_method": "canonical",
+"preferred_label": "faveur"
+},
+{
+"id": "keyterm:Mercy",
+"type": "keyterm",
+"confidence": 0.1605,
+"match_method": "canonical",
+"preferred_label": "pitié"
+},
+{
+"id": "keyterm:Disaster",
+"type": "keyterm",
+"confidence": 0.1605,
+"match_method": "canonical",
+"preferred_label": "malheur"
+},
+{
 "id": "keyterm:Unfaithful",
 "type": "keyterm",
 "confidence": 0.1605,
 "match_method": "canonical",
 "preferred_label": "être infidèle"
+},
+{
+"id": "keyterm:Happen",
+"type": "keyterm",
+"confidence": 0.1605,
+"match_method": "canonical",
+"preferred_label": "faire arriver"
 },
 {
 "id": "flora:Mulberry",
@@ -1190,25 +1190,11 @@
 "preferred_label": "grenier"
 },
 {
-"id": "realia:Sickle",
-"type": "realia",
-"confidence": 0.1005,
-"match_method": "canonical",
-"preferred_label": "faucille"
-},
-{
-"id": "fauna:Goat",
+"id": "fauna:Flock",
 "type": "fauna",
 "confidence": 0.1005,
 "match_method": "canonical",
-"preferred_label": "chèvre"
-},
-{
-"id": "fauna:Lamb",
-"type": "fauna",
-"confidence": 0.1005,
-"match_method": "canonical",
-"preferred_label": "agneau"
+"preferred_label": "troupeau"
 },
 {
 "id": "realia:Hand-mill",
@@ -1218,11 +1204,25 @@
 "preferred_label": "moulin à bras"
 },
 {
-"id": "fauna:Flock",
+"id": "realia:Sickle",
+"type": "realia",
+"confidence": 0.1005,
+"match_method": "canonical",
+"preferred_label": "faucille"
+},
+{
+"id": "fauna:Lamb",
 "type": "fauna",
 "confidence": 0.1005,
 "match_method": "canonical",
-"preferred_label": "troupeau"
+"preferred_label": "agneau"
+},
+{
+"id": "fauna:Goat",
+"type": "fauna",
+"confidence": 0.1005,
+"match_method": "canonical",
+"preferred_label": "chèvre"
 }
 ]
 }
